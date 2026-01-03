@@ -1,0 +1,3448 @@
+{
+  "intents": [
+    {
+      "id": "fatigue_and_weakness",
+      "name": "Fatigue and Weakness",
+      "context": "Causes of feeling tired and weak",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pain_or_burning_during_urination",
+      "name": "Pain or Burning During Urination",
+      "context": "Causes of pain or burning during urination",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "fever_tiredness_and_shakiness",
+      "name": "Fever, Tiredness, and Shakiness",
+      "context": "Symptoms of fever, tiredness, or shakiness",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "low_or_sad_mood",
+      "name": "Low or Sad Mood",
+      "context": "Causes of low or sad mood",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "high_blood_pressure",
+      "name": "High Blood Pressure",
+      "context": "Causes of high blood pressure",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "high_glucose_levels",
+      "name": "High Glucose Levels",
+      "context": "Causes of high glucose levels",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "preeclampsia",
+      "name": "Preeclampsia",
+      "context": "Understanding preeclampsia",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "preterm_labor_pains",
+      "name": "Preterm Labor Pains",
+      "context": "Understanding preterm labor pains",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "excessive_vomiting_during_pregnancy",
+      "name": "Excessive Vomiting During Pregnancy",
+      "context": "Causes of excessive vomiting",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "swollen_feet_during_pregnancy",
+      "name": "Swollen Feet During Pregnancy",
+      "context": "Causes and implications of swollen feet",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "obesity_during_pregnancy_complications",
+      "name": "Obesity During Pregnancy Complications",
+      "context": "Complications associated with obesity during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "malaria_and_pregnancy",
+      "name": "Malaria and Pregnancy",
+      "context": "Impact of malaria on pregnancy outcomes",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "back_pain_during_pregnancy",
+      "name": "Back Pain During Pregnancy",
+      "context": "Causes and remedies for back pain during pregnancy",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "sharp_pains_in_the_stomach_during_pregnancy",
+      "name": "Sharp Pains in the Stomach During Pregnancy",
+      "context": "Understanding round ligament pain during pregnancy",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "bleeding_during_pregnancy",
+      "name": "Bleeding During Pregnancy",
+      "context": "Understanding causes and implications of bleeding during pregnancy",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "hot_sweats_during_pregnancy",
+      "name": "Hot Sweats During Pregnancy",
+      "context": "Understanding hot sweats and body temperature changes during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "signs_of_labor",
+      "name": "Signs of Labor",
+      "context": "Identifying the onset of labor",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ectopic_pregnancy",
+      "name": "Ectopic Pregnancy",
+      "context": "Recognizing signs and symptoms of an ectopic pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "oligohydramnios",
+      "name": "Oligohydramnios",
+      "context": "Understanding oligohydramnios during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "miscarriage_or_fetal_loss",
+      "name": "Miscarriage or Fetal Loss",
+      "context": "Understanding miscarriage and fetal loss during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "placental_complications",
+      "name": "Placental Complications",
+      "context": "Understanding placental abruption and placenta previa during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "bleeding_in_late_pregnancy",
+      "name": "Bleeding in Late Pregnancy",
+      "context": "Understanding causes and implications of bleeding during late pregnancy",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "supplements_during_pregnancy",
+      "name": "Supplements During Pregnancy",
+      "context": "Importance of supplements, especially prenatal vitamins, during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "avoidances_during_pregnancy",
+      "name": "Avoidances During Pregnancy",
+      "context": "Importance of avoiding certain substances during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "dealing_with_morning_sickness",
+      "name": "Dealing with Morning Sickness",
+      "context": "Tips for managing morning sickness during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "exercise_during_pregnancy",
+      "name": "Exercise During Pregnancy",
+      "context": "Importance of walking and exercise during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "managing_stress_during_pregnancy",
+      "name": "Managing Stress During Pregnancy",
+      "context": "Techniques for coping with stress during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "fashion_choices_during_pregnancy",
+      "name": "Fashion Choices During Pregnancy",
+      "context": "Recommendations for clothing and footwear during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "caffeine_consumption_during_pregnancy",
+      "name": "Caffeine Consumption During Pregnancy",
+      "context": "Advice on consuming coffee, tea, and caffeinated beverages during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "alcohol_consumption_during_pregnancy",
+      "name": "Alcohol Consumption During Pregnancy",
+      "context": "Advice on consuming alcohol during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "medication_use_during_pregnancy",
+      "name": "Medication Use During Pregnancy",
+      "context": "Recommendations regarding medication and medicine usage during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "recommended_foods_during_pregnancy",
+      "name": "Recommended Foods During Pregnancy",
+      "context": "Advice on nutrition and dietary choices during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "herbs_to_avoid_during_pregnancy",
+      "name": "Herbs to Avoid During Pregnancy",
+      "context": "Advice on herbs and herbal supplements to avoid during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "prenatal_care_definition",
+      "name": "Prenatal Care Definition",
+      "context": "Definition and explanation of prenatal care",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "antenatal_care_definition",
+      "name": "Antenatal Care Definition",
+      "context": "Definition and explanation of antenatal care",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "timing_of_prenatal_care",
+      "name": "Timing of Prenatal Care",
+      "context": "Advice on when to initiate prenatal care",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "content_of_prenatal_care_checks",
+      "name": "Content of Prenatal Care Checks",
+      "context": "Description of what happens during prenatal care appointments",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sex_during_pregnancy",
+      "name": "Sex During Pregnancy",
+      "context": "Advice regarding sexual activity during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "headaches_during_pregnancy",
+      "name": "Headaches During Pregnancy",
+      "context": "Advice on managing headaches during pregnancy, particularly around the forehead",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "early_contractions_during_pregnancy",
+      "name": "Early Contractions During Pregnancy",
+      "context": "Explanation regarding early contractions during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "recurrent_miscarriages",
+      "name": "Recurrent Miscarriages",
+      "context": "Guidance for dealing with recurrent miscarriages after the first child",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "tetanus_toxoid_tt_injections_during_pregnancy",
+      "name": "Tetanus Toxoid (TT) Injections During Pregnancy",
+      "context": "Information about the schedule and number of TT injections during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "tetanus_toxoid_tt_injections_in_subsequent_pregn",
+      "name": "Tetanus Toxoid (TT) Injections in Subsequent Pregn",
+      "context": "Information about the need for TT injections in subsequent pregnancies after receiving the full course in a previous pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "breast_discharge_during_pregnancy",
+      "name": "Breast Discharge during Pregnancy",
+      "context": "Explanation regarding milk-like discharge from breasts during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "starting_antenatal_care",
+      "name": "Starting Antenatal Care",
+      "context": "Guidance on when to initiate antenatal care during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "postpartum_birth_control",
+      "name": "Postpartum Birth Control",
+      "context": "Information about when birth control methods can be initiated after childbirth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "conceiving_after_c_section",
+      "name": "Conceiving After C-Section",
+      "context": "Information about the recommended time frame to conceive again after a C-section birth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "missed_immunization_appointment",
+      "name": "Missed Immunization Appointment",
+      "context": "Advice on what to do if an immunization appointment is missed",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "missed_contraceptive_pill",
+      "name": "Missed Contraceptive Pill",
+      "context": "Advice on what to do if a contraceptive pill is missed",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "bleeding_after_implant",
+      "name": "Bleeding After Implant",
+      "context": "Advice on controlling bleeding after having an implant",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "sexual_intercourse_after_vaginal_stitch",
+      "name": "Sexual Intercourse After Vaginal Stitch",
+      "context": "Advice on when it's safe to resume sexual intercourse after receiving vaginal stitches post-delivery.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "recover_tight_vagina_after_childbirth",
+      "name": "Recover Tight Vagina After Childbirth",
+      "context": "Advice on methods to recover vaginal tightness after childbirth.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "movement_after_c_section",
+      "name": "Movement After C-Section",
+      "context": "Advice on when it's safe to start moving after having a C-section.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "washing_c_section_wound",
+      "name": "Washing C-Section Wound",
+      "context": "Clarification on whether washing a C-section wound with salt water is recommended.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "nighttime_crying",
+      "name": "Nighttime Crying",
+      "context": "Dealing with a baby who cries excessively at night, possibly due to colic pain.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "vaginal_delivery_after_c_section_vbac",
+      "name": "Vaginal Delivery After C-section (VBAC)",
+      "context": "Considering the possibility of having a vaginal delivery after a previous C-section.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "walking_during_labor",
+      "name": "Walking During Labor",
+      "context": "Discussing the benefits of walking during the labor process.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "drinking_tea_during_labor",
+      "name": "Drinking Tea During Labor",
+      "context": "Explaining the benefits of drinking tea during labor.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "antenatal_visits_frequency",
+      "name": "Antenatal Visits Frequency",
+      "context": "Clarifying the recommended number of antenatal visits during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "iud_and_uti_relationship",
+      "name": "IUD and UTI Relationship",
+      "context": "Clarifying the relationship between IUDs and UTIs.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "implant_misconceptions",
+      "name": "Implant Misconceptions",
+      "context": "Correcting misconceptions about contraceptive implants.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "hiv_and_pregnancy",
+      "name": "HIV and Pregnancy",
+      "context": "Addressing concerns about HIV transmission to unborn babies during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ultrasound_during_pregnancy",
+      "name": "Ultrasound During Pregnancy",
+      "context": "Discussing the timing and importance of the first ultrasound scan during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "safety_of_ultrasound_during_pregnancy",
+      "name": "Safety of Ultrasound During Pregnancy",
+      "context": "ddressing concerns about the safety of ultrasound scans for unborn babies during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "risks_of_x_ray_exposure_during_pregnancy",
+      "name": "Risks of X-ray Exposure During Pregnancy",
+      "context": "Addressing concerns about the potential risks of X-ray exposure to an unborn baby during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "installation",
+      "name": "installation",
+      "context": "Providing information about the number of ultrasound scans recommended during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "acupressure",
+      "name": "Acupressure",
+      "context": "Acupressure definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "airway",
+      "name": "Airway",
+      "context": "Airway definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "allergic_disorder",
+      "name": "Allergic disorder",
+      "context": "Allergic disorder definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "anemia",
+      "name": "Anemia",
+      "context": "Anemia defintion",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "antibodies",
+      "name": "Antibodies",
+      "context": "Antibodies definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "areola",
+      "name": "Areola",
+      "context": "Areola  definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "birth_defect",
+      "name": "Birth defect",
+      "context": "Birth defect  definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "contagious_disease",
+      "name": "Contagious disease",
+      "context": "what is a  Contagious disease",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "chromosomal_abnormalities",
+      "name": "Chromosomal abnormalities",
+      "context": "Chromosomal abnormalities definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "diaper_rash",
+      "name": "Diaper rash",
+      "context": "Diaper rash definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ectopic_or_extra_uterine_pregnancy",
+      "name": "Ectopic or extra-uterine pregnancy",
+      "context": "Ectopic or extra-uterine pregnancy definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "egg",
+      "name": "Egg",
+      "context": "Egg definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "embryo",
+      "name": "Embryo",
+      "context": "Embryo definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "esophagus",
+      "name": "Esophagus",
+      "context": "Esophagus definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "express",
+      "name": "Express",
+      "context": "Express definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "fertilization",
+      "name": "Fertilization",
+      "context": "what is  Fertilization",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "fetus",
+      "name": "Fetus",
+      "context": "Fetus definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "genetic_abnormalities",
+      "name": "Genetic abnormalities",
+      "context": "Genetic abnormalities definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "hemorrhage",
+      "name": "Hemorrhage",
+      "context": "Hemorrhage definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "immune_system",
+      "name": "Immune system",
+      "context": "Immune system definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "inverted_nipple",
+      "name": "Inverted nipple",
+      "context": "Inverted nipple definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "labour",
+      "name": "Labour",
+      "context": "Labour definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "mastitis",
+      "name": "Mastitis",
+      "context": "Mastitis definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "miscarriage",
+      "name": "Miscarriage",
+      "context": "Miscarriage  definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "nutrients",
+      "name": "Nutrients",
+      "context": "Nutrients definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "neural_tube",
+      "name": "Neural tube",
+      "context": "Neural tube definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "overproduction_of_milk",
+      "name": "Overproduction of milk",
+      "context": "Overproduction of milk definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "oxytocin",
+      "name": "Oxytocin",
+      "context": "Oxytocin definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "perineum",
+      "name": "Perineum",
+      "context": "Perineum definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pupil",
+      "name": "Pupil",
+      "context": "Pupil  definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "rhesus_factor_rh_factor",
+      "name": "Rhesus factor (Rh factor)",
+      "context": "Rhesus factor (Rh factor)  definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sexually_transmitted_infection_sti",
+      "name": "Sexually transmitted infection (STI)",
+      "context": "Sexually transmitted infection (STI) defintion",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sperm",
+      "name": "Sperm",
+      "context": "Sperm definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "spina_bifida",
+      "name": "Spina bifida",
+      "context": "Spina bifida  definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sterile",
+      "name": "Sterile",
+      "context": "Sterile  definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sodium",
+      "name": "Sodium",
+      "context": "Sodium   definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sudden_infant_death_syndrome",
+      "name": "Sudden infant death syndrome",
+      "context": "Sudden infant death syndrome definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "thrombophlebitis",
+      "name": "Thrombophlebitis",
+      "context": "Thrombophlebitis definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "trisomy",
+      "name": "Trisomy",
+      "context": "Trisomy  definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ultrasound",
+      "name": "Ultrasound",
+      "context": "Ultrasound  definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "uterine_rupture",
+      "name": "Uterine rupture",
+      "context": "Uterine rupture definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "urinary_catheter",
+      "name": "Urinary catheter",
+      "context": "Urinary catheter  definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "vernix_caseosa",
+      "name": "Vernix caseosa",
+      "context": "Vernix caseosa definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "weaning",
+      "name": "Weaning",
+      "context": "Weaning definition",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_experience",
+      "name": "pregnancy experience",
+      "context": "The emotional and physical journey of pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "menstrual_cycle",
+      "name": "menstrual cycle",
+      "context": "Understanding the timeline of menstruation in a woman's life.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "menstrual_cycle_length",
+      "name": "menstrual cycle length",
+      "context": "Calculating the duration of a menstrual cycle.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "menstrual_cycle_process",
+      "name": "menstrual_cycle_process",
+      "context": "Hormonal and physiological changes during the menstrual cycle.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ovulation_process",
+      "name": "ovulation_process",
+      "context": "The release of eggs and its role in reproduction.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ovulation_timing",
+      "name": "ovulation_timing",
+      "context": "Estimating ovulation based on the menstrual cycle.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ovulation_period",
+      "name": "ovulation_period",
+      "context": "Understanding the fertile period and chances of fertilization.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sperm_production",
+      "name": "sperm_production",
+      "context": "The continuous process of sperm production in men.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sperm_development",
+      "name": "sperm_development",
+      "context": "The process of sperm production and maturation.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "semen_composition",
+      "name": "semen_composition",
+      "context": "The mixture of sperm and fluids during ejaculation.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sperm_lifetime",
+      "name": "sperm_lifetime",
+      "context": "The quantity of sperm in semen and their lifespan.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pelvis_bone",
+      "name": "pelvis_bone",
+      "context": "The role of the pelvis bone in supporting abdominal organs.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ovary_function",
+      "name": "ovary_function",
+      "context": "The role of ovaries in egg production and hormone secretion.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "uterus_function",
+      "name": "uterus_function",
+      "context": "The role of the uterus in pregnancy and embryo development.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "fallopian_tube",
+      "name": "fallopian_tube",
+      "context": "The role of the Fallopian tubes in egg transport and fertilization.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "cervix_function",
+      "name": "cervix_function",
+      "context": "The role of the cervix in menstruation and childbirth.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "vagina_function",
+      "name": "vagina_function",
+      "context": "The structure and flexibility of the vagina.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "bladder_function",
+      "name": "bladder_function",
+      "context": "The role of the bladder in urine storage.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "perineum_function",
+      "name": "perineum_function",
+      "context": "The structure and role of the perineum in supporting pelvic organs.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "anus_function",
+      "name": "anus_function",
+      "context": "The role of the anus in waste elimination.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "urethra_function",
+      "name": "urethra_function",
+      "context": "The role of the urethra in urine elimination.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "clitoris_function",
+      "name": "clitoris_function",
+      "context": "The role of the clitoris in sexual pleasure.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "vulva_function",
+      "name": "vulva_function",
+      "context": "The external genitalia of females.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "bladder_male_function",
+      "name": "bladder_male_function",
+      "context": "The role of the bladder in male anatomy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "vas_deferens_function",
+      "name": "vas_deferens_function",
+      "context": "The role of the vas deferens in sperm transport.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "urethra_male_function",
+      "name": "urethra_male_function",
+      "context": "The role of the urethra in urine and semen transport in males.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "penis_function",
+      "name": "penis_function",
+      "context": "The role of the penis in male reproduction and sexual function.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "prostate_function",
+      "name": "prostate_function",
+      "context": "The role of the prostate in semen production.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "scrotum_function",
+      "name": "scrotum_function",
+      "context": "The role of the scrotum in protecting the testicles.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "testicle_function",
+      "name": "testicle_function",
+      "context": "The role of the testicles in sperm production.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "seminal_vesicle_function",
+      "name": "seminal_vesicle_function",
+      "context": "The role of the seminal vesicles in sperm storage.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "fertilization_process",
+      "name": "fertilization_process",
+      "context": "The process of fertilization when sperm and egg meet.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "implantation_process",
+      "name": "implantation_process",
+      "context": "The development of a fertilized egg and implantation in the uterus.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_test",
+      "name": "pregnancy_test",
+      "context": "The role of a pregnancy test in confirming fertilization.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_length_calculation",
+      "name": "pregnancy_length_calculation",
+      "context": "How the length of pregnancy is calculated.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_weeks",
+      "name": "pregnancy_weeks",
+      "context": "How pregnancy duration is measured in weeks.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "term_pregnancy",
+      "name": "term_pregnancy",
+      "context": "When a pregnancy is considered full-term.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_trimesters",
+      "name": "pregnancy_trimesters",
+      "context": "The division of pregnancy into trimesters.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "due_date_estimation",
+      "name": "due_date_estimation",
+      "context": "How to estimate a pregnancy due date.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ultrasound_due_date",
+      "name": "ultrasound_due_date",
+      "context": "The role of ultrasound in determining the due date.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "fetal_development_stages",
+      "name": "fetal_development_stages",
+      "context": "The stages of fetal development during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "first_trimester",
+      "name": "first_trimester",
+      "context": "The development of the fetus in the first trimester.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "first_trimester_ending",
+      "name": "first_trimester_ending",
+      "context": "Development of the fetus between 10 and 14 weeks.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "second_trimester",
+      "name": "second_trimester",
+      "context": "Development of the fetus from 15 to 28 weeks.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "third_trimester",
+      "name": "third_trimester",
+      "context": "Development of the fetus from 29 weeks to birth.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "amniotic_fluid",
+      "name": "amniotic_fluid",
+      "context": "The role of amniotic fluid during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "amniotic_sac",
+      "name": "amniotic_sac",
+      "context": "Description of the amniotic sac and its role during labor.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "placenta_umbilical_cord",
+      "name": "placenta, umbilical_cord",
+      "context": "Function and importance of the placenta and umbilical cord during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "physical_changes_pregnancy",
+      "name": "physical_changes, pregnancy",
+      "context": "Physical changes during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "heart_blood_vessels_lungs_pregnancy",
+      "name": "heart_blood_vessels_lungs, pregnancy",
+      "context": "Changes in the cardiovascular and respiratory system during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "hair_pregnancy",
+      "name": "hair, pregnancy",
+      "context": "Changes in hair growth during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "skin_pregnancy",
+      "name": "skin, pregnancy",
+      "context": "Skin changes during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "hyperpigmentation_pregnancy",
+      "name": "hyperpigmentation, pregnancy",
+      "context": "Hyperpigmentation and pregnancy mask during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "stretch_marks_pregnancy",
+      "name": "stretch marks, pregnancy",
+      "context": "Stretch marks during pregnancy and their treatment.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_skin_changes_acne_skin_tags_angiomas",
+      "name": "pregnancy skin changes, acne, skin tags, angiomas",
+      "context": "Other skin changes during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_bladder_kidneys_frequent_urination",
+      "name": "pregnancy, bladder, kidneys, frequent urination",
+      "context": "Changes in bladder and kidney function during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_stomach_intestines_digestion_heartburn_constipation",
+      "name": "pregnancy, stomach, intestines, digestion, heartburn, constipation",
+      "context": "How pregnancy affects digestion and causes heartburn and constipation.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_breasts_colostrum_breastfeeding_hormonal_changes",
+      "name": "pregnancy, breasts, colostrum, breastfeeding, hormonal changes",
+      "context": "Changes in the breasts during pregnancy in preparation for breastfeeding.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_uterus_posture_changes_body_adjustments",
+      "name": "pregnancy, uterus, posture changes, body adjustments",
+      "context": "Changes in the uterus during pregnancy and their impact on posture.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_vaginal_discharge_hormonal_changes",
+      "name": "pregnancy, vaginal discharge, hormonal changes",
+      "context": "Increased vaginal discharge during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_ligaments_joints_hormonal_changes",
+      "name": "pregnancy, ligaments, joints, hormonal changes",
+      "context": "Effects of pregnancy on ligaments and joints",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_fat_reserves_energy_storage_breastfeeding",
+      "name": "pregnancy, fat reserves, energy storage, breastfeeding",
+      "context": "Fat reserves during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_weight_gain_baby_growth_maternal_changes",
+      "name": "pregnancy, weight gain, baby growth, maternal changes",
+      "context": "Reasons for weight gain during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_healthy_weight_gain_diet_physical_activity",
+      "name": "pregnancy, healthy weight gain, diet, physical activity",
+      "context": "Importance of healthy weight gain and lifestyle during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_weight_prenatal_care_weight_gain_multiple_pregnancy",
+      "name": "pregnancy weight, prenatal care, weight gain, multiple pregnancy",
+      "context": "Monitoring weight gain during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "living_with_the_changes",
+      "name": "Living with the Changes",
+      "context": "Pregnancy can bring about various physical transformations, and each woman experiences these changes differently. These transformations may affect a woman's self-image and comfort with her body.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "emotional_changes",
+      "name": "Emotional Changes",
+      "context": "Pregnancy not only brings physical changes but also triggers emotional, psychological, and social transformations. The anticipation of motherhood can cause stress and raise numerous questions for some women.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "emotional_support",
+      "name": "Emotional Support",
+      "context": "Discussing your emotions with loved ones or other pregnant women can provide valuable support and help normalize the experience.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "emotional_well_being_support",
+      "name": "Emotional Well-being & Support",
+      "context": "Pregnancy emotions, self-care, seeking support, setting boundaries, depression risk.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "future_father_partner_s_experience",
+      "name": "Future Father/Partner's Experience",
+      "context": "Expectant fathers, involvement, prenatal support, emotional connection, role adaptation.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "couple_s_relationship_during_pregnancy",
+      "name": "Couple's Relationship During Pregnancy",
+      "context": "Relationship adjustments, communication, shared concerns, emotional support, partnership in parenting.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "family_adjustments_during_pregnancy",
+      "name": "Family Adjustments During Pregnancy",
+      "context": "Older children's feelings, sibling jealousy, emotional support, involving children in preparations, family bonding.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sexuality_during_pregnancy",
+      "name": "Sexuality During Pregnancy",
+      "context": "Changes in sexual desire, intimacy, discomfort, personal limits, and evolving perceptions as parents.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sexual_activity_during_pregnancy",
+      "name": "Sexual Activity During Pregnancy",
+      "context": "Medical advice against intercourse due to complications like bleeding, abdominal pain, placenta issues, or risk of premature labor.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sti_protection_during_pregnancy",
+      "name": "STI Protection During Pregnancy",
+      "context": "Importance of using condoms during sexual activity to prevent sexually transmitted infections (STIs) and protect both mother and baby.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "personal_care_during_pregnancy",
+      "name": "Personal Care during Pregnancy",
+      "context": "Safe use of cosmetics, creams, and makeup during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "hair_products_and_treatments_during_pregnancy",
+      "name": "Hair Products and Treatments during Pregnancy",
+      "context": "Safety of hair dyes, shampoos, highlights, and perms during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sunscreen_during_pregnancy",
+      "name": "Sunscreen during Pregnancy",
+      "context": "Importance of using sunscreen to protect against sun-related skin changes during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "insect_repellent_during_pregnancy",
+      "name": "Insect Repellent during Pregnancy",
+      "context": "Safe use of insect repellent during pregnancy, including recommended ingredients and concentrations.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "precautions_for_insect_repellent_use_during_pregnancy",
+      "name": "Precautions for Insect Repellent Use during Pregnancy",
+      "context": "Safety guidelines for applying insect repellents during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "limiting_exposure_to_insect_repellents",
+      "name": "Limiting Exposure to Insect Repellents",
+      "context": "Alternative methods to reduce exposure to insect repellents during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "use_of_citronella_and_lavender_oil",
+      "name": "Use of Citronella and Lavender Oil",
+      "context": "Risks associated with using citronella and lavender oil-based products during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "laser_hair_removal_and_electrolysis",
+      "name": "Laser Hair Removal and Electrolysis",
+      "context": "Safety of electrolysis and laser hair removal during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "tanning_salons",
+      "name": "Tanning Salons",
+      "context": "Risks of tanning salons during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "physical_activities",
+      "name": "Physical Activities",
+      "context": "Benefits of physical activity during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "being_active_day_to_day",
+      "name": "Being Active Day to Day",
+      "context": "Incorporating physical activity into daily routine during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "choice_of_activities",
+      "name": "Choice of Activities",
+      "context": "Selecting appropriate physical activities during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "precautions_for_physical_activity",
+      "name": "Precautions for Physical Activity",
+      "context": "Safety guidelines for physical activities during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "discomfort_during_physical_activity",
+      "name": "Discomfort During Physical Activity",
+      "context": "Addressing discomforts during physical activity in pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "tobacco_and_electronic_cigarettes_during_pregnancy",
+      "name": "Tobacco and Electronic Cigarettes During Pregnancy",
+      "context": "Risks of smoking and electronic cigarettes during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "smoking_risks_during_pregnancy",
+      "name": "Smoking Risks During Pregnancy",
+      "context": "Negative effects of smoking on fetal development and pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "quitting_smoking_during_pregnancy",
+      "name": "Quitting Smoking During Pregnancy",
+      "context": "Support and benefits of quitting smoking, even later in pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "electronic_cigarettes_during_pregnancy",
+      "name": "Electronic Cigarettes During Pregnancy",
+      "context": "Risks of using e-cigarettes during pregnancy and alternatives for quitting smoking.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "alcohol_during_pregnancy",
+      "name": "Alcohol During Pregnancy",
+      "context": "Risks of alcohol consumption during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "harmful_effects_of_alcohol_during_pregnancy",
+      "name": "Harmful Effects of Alcohol During Pregnancy",
+      "context": "Impact of alcohol consumption on pregnancy and fetal development.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "tips_for_avoiding_alcohol_during_pregnancy",
+      "name": "Tips for Avoiding Alcohol During Pregnancy",
+      "context": "Strategies for avoiding alcohol consumption during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "cannabis_use_during_pregnancy",
+      "name": "Cannabis Use During Pregnancy",
+      "context": "Risks associated with cannabis use during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "drug_use_during_pregnancy",
+      "name": "Drug Use During Pregnancy",
+      "context": "Risks of using drugs during pregnancy and seeking help.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "household_products_during_pregnancy",
+      "name": "Household Products During Pregnancy",
+      "context": "Safe use of cleaning products during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "paint_and_paint_remover_during_pregnancy",
+      "name": "Paint and Paint Remover During Pregnancy",
+      "context": "Safe use of paints and paint removers during pregnancy.",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "cats_and_pregnancy",
+      "name": "Cats and Pregnancy",
+      "context": "Precautions for pregnant women with pet cats.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "gardening_and_pregnancy",
+      "name": "Gardening and Pregnancy",
+      "context": "Precautions for pregnant women gardening.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "health_and_safety_at_work_during_pregnancy",
+      "name": "Health and Safety at Work During Pregnancy",
+      "context": "Workplace accommodations for pregnant or breastfeeding women in Québec.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "travel_safety_during_pregnancy",
+      "name": "Travel Safety During Pregnancy",
+      "context": "Importance of seat belt usage and proper positioning during pregnancy for safety.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "air_travel_during_pregnancy",
+      "name": "Air Travel During Pregnancy",
+      "context": "Guidelines for pregnant women considering air travel, including airline-specific rules and health precautions.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "overseas_travel_during_pregnancy",
+      "name": "Overseas Travel During Pregnancy",
+      "context": "Recommendations for pregnant women planning international trips, including health considerations and travel advice resources.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "zika_virus_and_pregnancy",
+      "name": "Zika Virus and Pregnancy",
+      "context": "Guidelines and precautions for pregnant women regarding the risks associated with Zika virus exposure during travel.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "insurance_and_pregnancy",
+      "name": "Insurance and Pregnancy",
+      "context": "Importance of ensuring adequate insurance coverage when traveling abroad, particularly for medical care during pregnancy and birth.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "eating_well_during_pregnancy",
+      "name": "Eating Well During Pregnancy",
+      "context": "Importance of maintaining a balanced and nutritious diet during pregnancy for the health of both mother and baby.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "eating_regularly_during_pregnancy",
+      "name": "Eating Regularly During Pregnancy",
+      "context": "Advice on structuring meals and snacks throughout the day to maintain energy levels and manage pregnancy discomforts.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "appetite_during_pregnancy",
+      "name": "Appetite During Pregnancy",
+      "context": "Changes in appetite due to physical and hormonal shifts during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_cravings",
+      "name": "Pregnancy Cravings",
+      "context": "The experience of food cravings during pregnancy and how to manage them.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_aversions",
+      "name": "Pregnancy Aversions",
+      "context": "The phenomenon of food aversions during pregnancy and how to handle them.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "nutritional_diet_during_pregnancy",
+      "name": "Nutritional Diet During Pregnancy",
+      "context": "The importance of a balanced diet during pregnancy, including key food groups.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "vegetables_and_fruits_during_pregnancy",
+      "name": "Vegetables and Fruits During Pregnancy",
+      "context": "The importance and versatility of vegetables and fruits in a pregnancy diet.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "tips_for_eating_vegetables_and_fruits_during_pregnancy",
+      "name": "Tips for Eating Vegetables and Fruits During Pregnancy",
+      "context": "Guidance on gradually increasing vegetable and fruit intake and selecting healthier options.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "whole_grain_foods_during_pregnancy",
+      "name": "Whole Grain Foods During Pregnancy",
+      "context": "Importance of whole grain foods as a primary energy source and their nutritional benefits during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "protein_foods_during_pregnancy",
+      "name": "Protein Foods During Pregnancy",
+      "context": "The role of protein in supporting fetal development and maintaining maternal energy levels during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "dairy_products_during_pregnancy",
+      "name": "Dairy Products During Pregnancy",
+      "context": "The nutritional benefits of dairy products for pregnant women and their babies, with practical tips for incorporating them into daily meals and snacks.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "lactose_intolerance_and_pregnancy",
+      "name": "Lactose Intolerance and Pregnancy",
+      "context": "Managing lactose intolerance during pregnancy by choosing suitable alternatives and aids for digestion.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "soy_products_and_pregnancy_nutrition",
+      "name": "Soy Products and Pregnancy Nutrition",
+      "context": "The nutritional benefits of fortified soy beverages and soy-based products during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "legumes_nuts_and_seeds_in_pregnancy",
+      "name": "Legumes, Nuts, and Seeds in Pregnancy",
+      "context": "The nutritional value and versatility of legumes, nuts, and seeds as plant-based protein sources during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "meat_game_and_poultry_in_pregnancy",
+      "name": "Meat, Game, and Poultry in Pregnancy",
+      "context": "Importance of meat, game, and poultry in providing essential nutrients during pregnancy while highlighting necessary precautions.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "fish_and_seafood_in_pregnancy",
+      "name": "Fish and Seafood in Pregnancy",
+      "context": "Nutritional value of fish and seafood during pregnancy and their role in fetal development.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "fish_and_seafood_precautions_during_pregnancy",
+      "name": "Fish and Seafood Precautions During Pregnancy",
+      "context": "Guidelines for pregnant women on choosing fish and seafood with low mercury and other contaminants.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "nutritious_snack_ideas_during_pregnancy",
+      "name": "Nutritious Snack Ideas During Pregnancy",
+      "context": "Snack suggestions for pregnant individuals to ensure they get necessary nutrients.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "vitamin_and_mineral_supplements",
+      "name": "Vitamin and Mineral Supplements",
+      "context": "Increased nutrient requirements during pregnancy, the importance of prenatal supplements.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "folic_acid",
+      "name": "Folic Acid",
+      "context": "Importance of folic acid during pregnancy and its food sources.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "iron",
+      "name": "Iron",
+      "context": "Importance of iron during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "animal_based_foods",
+      "name": "Animal-based foods",
+      "context": "Sources of iron from animal-based foods.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "plant_based_foods",
+      "name": "Plant-based foods",
+      "context": "Sources of iron from plant-based foods and tips for absorption.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "calcium_and_vitamin_d",
+      "name": "Calcium and vitamin D",
+      "context": "Importance of calcium and vitamin D for pregnancy, and food sources.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "omega_3s",
+      "name": "Omega-3s",
+      "context": "Importance of omega-3 fatty acids during pregnancy and food sources.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "fibre",
+      "name": "Fibre",
+      "context": "Importance of fiber during pregnancy and food sources.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "drinks",
+      "name": "Drinks",
+      "context": "Hydration needs during pregnancy and recommended beverages.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "coffee_and_caffeinated_beverages",
+      "name": "Coffee and Caffeinated Beverages",
+      "context": "Caffeine intake guidelines during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "herbal_teas",
+      "name": "Herbal Teas",
+      "context": "Safety of herbal teas during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "artificial_sweeteners",
+      "name": "Artificial Sweeteners",
+      "context": "Safety of artificial sweeteners during pregnancy.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "special_needs",
+      "name": "Special Needs",
+      "context": "Special dietary considerations during pregnancy, including gestational diabetes.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "twin_or_multiple_pregnancies",
+      "name": "Twin or Multiple Pregnancies",
+      "context": "Dietary needs and challenges for women carrying multiple babies.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "diets_vegetarianism_and_veganism",
+      "name": "Diets, Vegetarianism and Veganism",
+      "context": "Managing pregnancy with vegetarian or vegan diets.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "dieting_pregnancy",
+      "name": "Dieting, Pregnancy",
+      "context": "Dieting during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "preventing_allergies_pregnancy",
+      "name": "Preventing allergies, Pregnancy",
+      "context": "Food allergies during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "preventing_food_borne_infections_hygiene_pregnancy",
+      "name": "Preventing food-borne infections, Hygiene, Pregnancy",
+      "context": "Risk of food-borne infections during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "prevention_tips_for_the_whole_family_food_safety_family_hygiene",
+      "name": "Prevention tips for the whole family, Food safety, Family hygiene",
+      "context": "Preventing food-borne infections, Food safety for the family",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "cleanliness_food_safety",
+      "name": "Cleanliness, Food Safety",
+      "context": "Hand washing, disinfecting surfaces, maintaining hygiene in the kitchen, food handling",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "storage_preservation_food_safety",
+      "name": "Storage, Preservation, Food Safety",
+      "context": "Proper fridge and freezer temperatures, handling perishable foods, storing raw meat",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "food_handling_hygiene_defrosting",
+      "name": "Food Handling, Hygiene, Defrosting",
+      "context": "Washing fruits and vegetables, handling damaged produce, defrosting methods, avoiding cross-contamination",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "cooking_safety_food_temperature_serving",
+      "name": "Cooking Safety, Food Temperature, Serving",
+      "context": "Using a food thermometer, cooking frozen vegetables, serving temperature",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_infections_toxoplasmosis_listeriosis",
+      "name": "Pregnancy, Infections, Toxoplasmosis, Listeriosis",
+      "context": "Immune system changes, risks of infections, toxoplasmosis transmission",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "listeriosis_pregnancy_risks_symptoms",
+      "name": "Listeriosis, Pregnancy, Risks, Symptoms",
+      "context": "Listeria monocytogenes, effects on pregnancy, complications, symptoms",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "listeriosis_foods_contamination_prevention",
+      "name": "Listeriosis, Foods, Contamination, Prevention",
+      "context": "Listeria monocytogenes, contamination sources, food safety, risk foods",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_meat_poultry_food_safety",
+      "name": "Pregnancy, Meat, Poultry, Food Safety",
+      "context": "Safe meat choices, foods to avoid, reheating, contamination",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_fish_seafood_food_safety",
+      "name": "Pregnancy, Fish, Seafood, Food Safety",
+      "context": "Safe seafood choices, raw fish, reheating",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_eggs_egg_based_products_food_safety",
+      "name": "Pregnancy, Eggs, Egg-based Products, Food Safety",
+      "context": "Safe egg preparation, raw or undercooked eggs, pasteurized products",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_fruits_vegetables_food_safety",
+      "name": "Pregnancy, Fruits, Vegetables, Food Safety",
+      "context": "Safe handling of fruits, vegetables, juice, and sprouts",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_dairy_milk_safety",
+      "name": "Pregnancy, Dairy, Milk Safety",
+      "context": "Pasteurized versus unpasteurized dairy products",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_cheese_safety",
+      "name": "Pregnancy, Cheese Safety",
+      "context": "Safe cheeses and cheeses to avoid during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "health_professionals_and_services",
+      "name": "Health professionals and services",
+      "context": "Prenatal care providers, access to services, midwife options",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "doulas",
+      "name": "Doulas",
+      "context": "Role of doulas, choosing a doula, informing health professionals, fees",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "clscs",
+      "name": "CLSCs",
+      "context": "Services offered by CLSCs, collaboration with childcare centres, post-birth follow-up",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "info_sant_info_social",
+      "name": "Info-Santé, Info-Social",
+      "context": "Availability of hotline services, health and psychosocial support, access and confidentiality",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "prenatal_classes",
+      "name": "Prenatal classes",
+      "context": "Topics covered, group setting, partner involvement, finding local classes",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "prenatal_activities",
+      "name": "Prenatal activities",
+      "context": "Types of activities, benefits, availability, and finding local classes",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "first_prenatal_appointment",
+      "name": "First Prenatal Appointment",
+      "context": "First appointment timing, health history, physical exam",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "questions_during_first_prenatal_appointment",
+      "name": "Questions During First Prenatal Appointment",
+      "context": "Health history, family history, lifestyle, and tests",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "physical_exam_and_subsequent_appointments",
+      "name": "Physical Exam and Subsequent Appointments",
+      "context": "Full physical exam, gynecological exam, monitoring pregnancy progress",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "blood_tests_and_urine_analyses",
+      "name": "Blood Tests and Urine Analyses",
+      "context": "Blood glucose, anemia, disease screening, Rh factor, rubella antibodies",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "vaginal_swabs_and_sti_screening",
+      "name": "Vaginal Swabs and STI Screening",
+      "context": "STIs, Group B Streptococcus, screening, antibiotics",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ultrasound_examination",
+      "name": "Ultrasound Examination",
+      "context": "Baby development, placenta, ultrasound purpose, baby sex",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "screening_tests_prenatal_screening_program",
+      "name": "Screening Tests, Prenatal Screening Program",
+      "context": "Trisomy screening, optional tests, decision-making",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "biochemical_test_trisomy_screening",
+      "name": "Biochemical Test, Trisomy Screening",
+      "context": "Blood test, trisomy probability, follow-up tests",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ultrasound_nuchal_translucency_trisomy_screening",
+      "name": "Ultrasound, Nuchal Translucency, Trisomy Screening",
+      "context": "Ultrasound test, nuchal translucency, chromosomal abnormalities",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "genomic_test_trisomy_screening",
+      "name": "Genomic Test, Trisomy Screening",
+      "context": "Genomic test, trisomy 21, 18, and 13, blood test",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "diagnostic_test_chromosomal_anomaly",
+      "name": "Diagnostic Test, Chromosomal Anomaly",
+      "context": "Diagnostic test, risk, miscarriage, decision-making, support",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "dental_care_pregnancy",
+      "name": "Dental Care, Pregnancy",
+      "context": "Dental care during pregnancy, dental visits, non-emergency treatments",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "eye_care_pregnancy",
+      "name": "Eye Care, Pregnancy",
+      "context": "Vision changes, eye discomfort, eye care during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "x_rays_pregnancy",
+      "name": "X-rays, Pregnancy",
+      "context": "Safety precautions, potential risks of x-rays during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "vaccines_flu_pregnancy",
+      "name": "Vaccines, Flu, Pregnancy",
+      "context": "Flu vaccine recommendation during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "vaccines_pertussis_pregnancy",
+      "name": "Vaccines, Pertussis, Pregnancy",
+      "context": "Pertussis vaccine recommendation during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "contagious_diseases_pregnancy_health_precautions",
+      "name": "Contagious Diseases, Pregnancy, Health Precautions",
+      "context": "Contact with contagious diseases during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pertussis_pregnancy_whooping_cough_exposure",
+      "name": "Pertussis, Pregnancy, Whooping Cough, Exposure",
+      "context": "Exposure to pertussis (whooping cough) before due date",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "cytomegalovirus_cmv_pregnancy_transmission_risk",
+      "name": "Cytomegalovirus (CMV), Pregnancy, Transmission, Risk",
+      "context": "Cytomegalovirus (CMV) during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "fifth_disease_pregnancy_parvovirus_b19_infection_risk",
+      "name": "Fifth Disease, Pregnancy, Parvovirus B19, Infection, Risk",
+      "context": "Fifth disease during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "rubella_pregnancy_german_measles_infection_risk",
+      "name": "Rubella, Pregnancy, German Measles, Infection, Risk",
+      "context": "Rubella during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "measles_pregnancy_infection_risk_miscarriage",
+      "name": "Measles, Pregnancy, Infection, Risk, Miscarriage",
+      "context": "Measles during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "chickenpox_pregnancy_risk_vaccination_exposure",
+      "name": "Chickenpox, Pregnancy, Risk, Vaccination, Exposure",
+      "context": "Chickenpox during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "contagious_diseases_pregnancy_stis_risk",
+      "name": "Contagious diseases, Pregnancy, STIs, Risk",
+      "context": "Other contagious diseases and STI screening during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_medication_natural_health_products_health_consultation",
+      "name": "Pregnancy, Medication, Natural health products, Health consultation",
+      "context": "Medication use and health products during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_medication_health_consultation",
+      "name": "Pregnancy, Medication, Health consultation",
+      "context": "Medication use during pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "over_the_counter_medication_during_pregnancy",
+      "name": "Over-the-counter medication during pregnancy",
+      "context": "Pregnancy, medication safety, pharmacist consultation",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "natural_health_products_during_pregnancy",
+      "name": "Natural health products during pregnancy",
+      "context": "Pregnancy, natural health products, safety concerns",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pregnancy_discomforts_and_fatigue",
+      "name": "Pregnancy discomforts and fatigue",
+      "context": "Pregnancy changes, fatigue, tips for relief",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "nausea_and_vomiting_in_pregnancy",
+      "name": "Nausea and vomiting in pregnancy",
+      "context": "Causes, relief, when to seek help",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "leg_cramps_during_pregnancy",
+      "name": "Leg cramps during pregnancy",
+      "context": "Causes, relief, when to seek medical help",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "heartburn_and_acid_reflux_during_pregnancy",
+      "name": "Heartburn and acid reflux during pregnancy",
+      "context": "Causes, relief strategies, when to seek medical advice",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "constipation_during_pregnancy",
+      "name": "Constipation during pregnancy",
+      "context": "Causes, relief strategies, when to seek medical advice",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "hemorrhoids_during_pregnancy",
+      "name": "Hemorrhoids during pregnancy",
+      "context": "Causes, relief strategies, when to seek medical advice",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "varicose_veins_and_swelling",
+      "name": "Varicose veins and swelling",
+      "context": "Causes, relief strategies, when to seek medical advice",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "numbness_and_pain_in_the_hands",
+      "name": "Numbness and pain in the hands",
+      "context": "Causes, relief strategies, when to seek medical advice",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "back_pain",
+      "name": "Back pain",
+      "context": "Causes, relief strategies, when to seek medical advice",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "pregnancy_gingivitis",
+      "name": "Pregnancy gingivitis",
+      "context": "Causes, prevention, when to see a dentist",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "common_health_problems_during_pregnancy",
+      "name": "Common health problems during pregnancy",
+      "context": "Health issues unrelated to pregnancy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "vaginal_bleeding_in_early_pregnancy",
+      "name": "Vaginal bleeding in early pregnancy",
+      "context": "Bleeding causes, consultation, emergency situations",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "vaginal_bleeding_after_14_weeks_of_pregnancy",
+      "name": "Vaginal bleeding after 14 weeks of pregnancy",
+      "context": "Causes, consultation, and evaluation",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "loss_of_consciousness_fainting_during_pregnancy",
+      "name": "Loss of consciousness (fainting) during pregnancy",
+      "context": "Causes, symptoms, and when to seek help",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "severe_headaches_upper_abdominal_pain_or_vision_changes_during_pregnancy",
+      "name": "Severe headaches, upper abdominal pain, or vision changes during pregnancy",
+      "context": "Symptoms to watch for, when to seek medical help",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "fever_during_pregnancy",
+      "name": "Fever during pregnancy",
+      "context": "Fever as a sign of infection, pregnancy risks",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "fever_management_during_pregnancy",
+      "name": "Fever management during pregnancy",
+      "context": "When to seek medical advice for fever, acetaminophen use",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "baby_movement_during_pregnancy",
+      "name": "Baby movement during pregnancy",
+      "context": "Reduced or lack of baby movement after 26 weeks",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "contractions_before_37_weeks",
+      "name": "Contractions before 37 weeks",
+      "context": "Difference between Braxton Hicks contractions and real contractions",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "premature_labor_symptoms",
+      "name": "Premature labor symptoms",
+      "context": "Regular contractions and increased discharge before 37 weeks",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "abdominal_pain_and_heartburn",
+      "name": "Abdominal pain and heartburn",
+      "context": "Symptoms of heartburn and its causes",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "intestinal_cramps",
+      "name": "Intestinal cramps",
+      "context": "Symptoms of intestinal cramps and their causes",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "urinary_tract_infection",
+      "name": "Urinary tract infection",
+      "context": "Symptoms and signs of a urinary tract infection (UTI)",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ligament_pain",
+      "name": "Ligament pain",
+      "context": "Symptoms of ligament pain during pregnancy",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "uterine_contractions",
+      "name": "Uterine contractions",
+      "context": "Symptoms and characteristics of uterine contractions",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "loss_of_amniotic_fluid",
+      "name": "Loss of amniotic fluid",
+      "context": "Amniotic fluid discharge and its significance",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "types_of_discharge_during_pregnancy",
+      "name": "Types of discharge during pregnancy",
+      "context": "Identifying vaginal discharge, urine, and amniotic fluid",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "miscarriage_and_mourning",
+      "name": "Miscarriage and mourning",
+      "context": "Early pregnancy bleeding and miscarriage",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "rh_negative_blood_miscarriage",
+      "name": "Rh negative blood, miscarriage",
+      "context": "Rh negative blood and miscarriage risk",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "miscarriage_risk_with_age",
+      "name": "Miscarriage risk with age",
+      "context": "Miscarriage risk increases with age, particularly for women aged 35 and older.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "trying_to_conceive_after_miscarriage",
+      "name": "Trying to conceive after miscarriage",
+      "context": "Wait for one normal menstrual cycle after miscarriage before trying again; consult a health professional after multiple miscarriages.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "grieving_after_pregnancy_loss",
+      "name": "Grieving after pregnancy loss",
+      "context": "Emotional reactions to miscarriage or ectopic pregnancy; myths about causes; seeking support.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "grieving_the_loss_of_an_unborn_child",
+      "name": "Grieving the loss of an unborn child",
+      "context": "Emotional impact of pregnancy loss, grieving process, seeking support, informing others, and parental benefits.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "high_blood_pressure_during_pregnancy",
+      "name": "High blood pressure during pregnancy",
+      "context": "Hypertension, blood pressure, treatment, hospitalization, inducing labor.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "multiple_pregnancies",
+      "name": "Multiple pregnancies",
+      "context": "Twins, prenatal care, identical twins, fraternal twins, family planning.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "multiple_pregnancies_complications",
+      "name": "Multiple pregnancies complications",
+      "context": "Pregnancy discomfort, preterm labor, prenatal care, nutritional needs, support for parents of multiples.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "domestic_violence_during_pregnancy",
+      "name": "Domestic violence during pregnancy",
+      "context": "Abusive relationships, signs of violence, control in relationships.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "impact_of_domestic_violence_during_pregnancy",
+      "name": "Impact of domestic violence during pregnancy",
+      "context": "Consequences on health, breaking the silence, seeking help.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "decision_to_breastfeed",
+      "name": "Decision to breastfeed",
+      "context": "Health recommendations, reasons for breastfeeding, preparation for challenges.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "breastfeeding_and_health",
+      "name": "Breastfeeding and health",
+      "context": "Benefits of breastfeeding for baby and mother, illness precautions, medication safety.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "a_learned_skill_in_breastfeeding",
+      "name": "A learned skill in breastfeeding",
+      "context": "Breastfeeding as a learning process, challenges, and support during the early stages.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "starting_milk_production_colostrum",
+      "name": "Starting milk production - Colostrum",
+      "context": "The early stages of breastfeeding, the role of colostrum, and the initiation of milk production post-birth.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "breast_stimulation",
+      "name": "Breast stimulation",
+      "context": "The importance of breast stimulation for milk production and preventing engorgement.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "when_your_breast_milk_comes_in",
+      "name": "When your breast milk \"comes in\"",
+      "context": "The process of milk coming in after childbirth.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "the_composition_of_breast_milk",
+      "name": "The composition of breast milk",
+      "context": "The makeup and nutritional content of breast milk.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "ways_to_make_breastfeeding_easier",
+      "name": "Ways to make breastfeeding easier",
+      "context": "Tips for initiating breastfeeding and improving the experience.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "staying_close_to_baby_and_being_attentive_to_hunger_signs",
+      "name": "Staying close to baby and being attentive to hunger signs",
+      "context": "The importance of proximity and awareness of hunger cues for breastfeeding.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "bringing_your_baby_to_the_breast",
+      "name": "Bringing your baby to the breast",
+      "context": "Establishing a good latch for effective breastfeeding and pain prevention.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "breastfeeding_on_demand_or_often_enough_to_meet_baby_s_needs",
+      "name": "Breastfeeding on demand or often enough to meet baby’s needs",
+      "context": "Addressing the frequency and duration of breastfeeding sessions.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "information_and_precautions_regarding_bottles_and_pacifiers",
+      "name": "Information and precautions regarding bottles and pacifiers",
+      "context": "Addressing potential impacts of bottle-feeding and pacifier use on breastfeeding.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "breastfeeding_accessories",
+      "name": "Breastfeeding accessories",
+      "context": "Overview of optional breastfeeding accessories and their usefulness.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "common_concerns_and_possible_problems",
+      "name": "Common concerns and possible problems",
+      "context": "Addressing common concerns and problems related to breastfeeding.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "the_importance_of_a_support_network",
+      "name": "The importance of a support network",
+      "context": "Emphasizing the role of partners and support systems in breastfeeding.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "support_from_family_and_friends",
+      "name": "Support from family and friends",
+      "context": "Encouraging open communication with family and friends regarding breastfeeding plans.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "preparing_for_childbirth",
+      "name": "Preparing for childbirth",
+      "context": "Guidance on preparing for birth and hospital or birthing center stay.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "what_to_bring_to_the_hospital_or_birthing_centre",
+      "name": "What to bring to the hospital or birthing centre",
+      "context": "Items to pack for the mother’s hospital stay",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "what_to_bring_for_the_partner_and_baby",
+      "name": "What to bring for the partner and baby",
+      "context": "Items to pack for the partner and baby during the hospital stay",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "vaginal_birth_after_caesarean_vbac",
+      "name": "Vaginal Birth After Caesarean (VBAC)",
+      "context": "Advantages, risks, and possibility of VBAC after a previous C-section",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "decision_to_have_a_vbac",
+      "name": "Decision to Have a VBAC",
+      "context": "Factors influencing VBAC decision, changing plans, and the role of healthcare providers",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "preparing_for_a_vbac",
+      "name": "Preparing for a VBAC",
+      "context": "Preparing for a vaginal birth after C-section, support during labor, pain relief options",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "breech_presentation",
+      "name": "Breech Presentation",
+      "context": "Turning a breech baby, vaginal delivery of breech babies, cesarean option",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "birth_plan",
+      "name": "Birth Plan",
+      "context": "Preparing a birth plan, communicating preferences, hospital features",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "birth_plan_considerations",
+      "name": "Birth Plan Considerations",
+      "context": "Support during birth, coping with pain, environment, techniques, positions",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "interventions_during_childbirth",
+      "name": "Interventions During Childbirth",
+      "context": "Possible interventions, reasons, effects, and unexpected developments",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "first_moments_with_your_baby",
+      "name": "First Moments with Your Baby",
+      "context": "Skin-to-skin contact, rooming-in, privacy, and hospital routines",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "exams_and_interventions_after_birth",
+      "name": "Exams and Interventions After Birth",
+      "context": "Post-birth procedures, breastfeeding support, hospital measures",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "feeding_your_baby",
+      "name": "Feeding Your Baby",
+      "context": "Breastfeeding plans, hospital support, formula use",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "preparing_for_baby_s_arrival_at_home",
+      "name": "Preparing for Baby’s Arrival at Home",
+      "context": "Tips for organizing the home, asking for help, and being flexible",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "labor_onset_and_mucus_plug",
+      "name": "Labor Onset and Mucus Plug",
+      "context": "Timing of labor, mucus plug, and signs of labor",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "contractions_and_labor",
+      "name": "Contractions and Labor",
+      "context": "Contractions as the start of labor, pain variations",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "breaking_of_the_waters",
+      "name": "Breaking of the Waters",
+      "context": "Rupture of the amniotic membrane, labor onset",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "when_to_go_to_the_hospital",
+      "name": "When to Go to the Hospital",
+      "context": "Contractions, water breaking, blood loss, lack of movement",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "coping_with_labor_pain",
+      "name": "Coping with Labor Pain",
+      "context": "Labor pain, coping techniques, contractions",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "support_during_childbirth",
+      "name": "Support During Childbirth",
+      "context": "Importance of having a trusted companion, partner’s role in labor",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "supportive_birthing_environment",
+      "name": "Supportive Birthing Environment",
+      "context": "Importance of calmness, safety, and confidence during childbirth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "coping_with_childbirth_pain",
+      "name": "Coping with Childbirth Pain",
+      "context": "Techniques such as movement and positioning to alleviate labor pain",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "using_water_for_pain_relief",
+      "name": "Using Water for Pain Relief",
+      "context": "Baths and showers as pain management options during childbirth",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "massage_for_pain_relief",
+      "name": "Massage for Pain Relief",
+      "context": "Massage techniques during childbirth",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "compresses_and_relaxation_methods",
+      "name": "Compresses and Relaxation Methods",
+      "context": "Pain relief techniques with compresses and relaxation methods during childbirth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "additional_pain_relief_techniques",
+      "name": "Additional Pain Relief Techniques",
+      "context": "Sterile water injections, TENS machines, and pain medication as options",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "childbirth_pain_coping_strategies",
+      "name": "Childbirth Pain Coping Strategies",
+      "context": "Emotional support, movement, relaxation, and sensory comfort during labour",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "positions_for_labour_comfort",
+      "name": "Positions for Labour Comfort",
+      "context": "Cervical dilation, relaxation, and effective labour positions",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "stages_of_labor",
+      "name": "Stages of Labor",
+      "context": "Childbirth, labor stages, cervix dilation, baby birth, placenta delivery",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "latent_phase_of_labor",
+      "name": "Latent Phase of Labor",
+      "context": "Early labor, contractions, false labor, cervix ripening, hospital visit",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "active_labor_and_descent",
+      "name": "Active Labor and Descent",
+      "context": "Active labor, contraction intensity, cervix dilation, second stage, emotional experience",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pushing_stage",
+      "name": "Pushing Stage",
+      "context": "Cervix dilation, urge to push, bowel movement, perineal tear, epidural impact",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "delivery_of_placenta",
+      "name": "Delivery of Placenta",
+      "context": "Placenta delivery, uterine contractions, breastfeeding, hemorrhaging, oxytocin",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "first_moments_with_baby",
+      "name": "First Moments with Baby",
+      "context": "Skin-to-skin contact, newborn care, breastfeeding, bonding, health benefits",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "post_birth_bonding",
+      "name": "Post-birth Bonding",
+      "context": "Skin-to-skin alternatives, bonding with baby, parental connection, emotional discovery",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "membrane_sweep",
+      "name": "Membrane Sweep",
+      "context": "Stripping membranes, procedure for inducing labour, discomfort, spotting",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "inducing_labour",
+      "name": "Inducing Labour",
+      "context": "Medical reasons for induction, health of mother or baby, after 41 weeks, water breaking without contractions",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "methods_of_inducing_labour",
+      "name": "Methods of Inducing Labour",
+      "context": "Cervix ripeness, hormonal treatments, catheter with balloon, medication, rupturing the amniotic membrane",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "stimulating_labour",
+      "name": "Stimulating Labour",
+      "context": "Oxytocin, cervix dilation, strengthening contractions",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "fetal_monitoring",
+      "name": "Fetal Monitoring",
+      "context": "Monitoring duration, sensors, heartbeat, contractions, movement",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "reasons_for_fetal_monitoring",
+      "name": "Reasons for Fetal Monitoring",
+      "context": "Health problems, baby concerns, last trimester",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "inducing_or_stimulating_labour",
+      "name": "Inducing or Stimulating Labour",
+      "context": "Monitoring during induction or stimulation, ensuring baby’s well-being",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "labour_monitoring",
+      "name": "Labour Monitoring",
+      "context": "Reasons for monitoring during labour, when it’s necessary",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "pain_medication_options",
+      "name": "Pain Medication Options",
+      "context": "Pain relief methods available during labor",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "epidural_anaesthesia",
+      "name": "Epidural Anaesthesia",
+      "context": "Pain relief method during labor",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "epidural_anaesthesia_pre_procedure_effects",
+      "name": "Epidural Anaesthesia - Pre-Procedure & Effects",
+      "context": "Steps before epidural and its potential effects",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "narcotics_for_pain_relief",
+      "name": "Narcotics for Pain Relief",
+      "context": "Use of narcotics for pain relief during labor",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "nitrous_oxide_for_pain_relief",
+      "name": "Nitrous Oxide for Pain Relief",
+      "context": "Use of nitrous oxide (\"laughing gas\") during labor",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "pudendal_nerve_block_for_pain_relief",
+      "name": "Pudendal Nerve Block for Pain Relief",
+      "context": "Use of pudendal nerve block during labor",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "episiotomy_in_childbirth",
+      "name": "Episiotomy in Childbirth",
+      "context": "Procedure, purpose, and concerns regarding episiotomy",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "caesarean_section_c_section",
+      "name": "Caesarean Section (C-Section)",
+      "context": "Definition, procedure, and statistics",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "caesarean_section",
+      "name": "Caesarean Section",
+      "context": "Planned and unplanned C-sections, medical reasons",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "caesarean_delivery",
+      "name": "Caesarean Delivery",
+      "context": "Procedures, anaesthesia, skin-to-skin contact, incision",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "caesarean_consequences",
+      "name": "Caesarean Consequences",
+      "context": "Short-term effects, long-term effects, complications, baby’s health",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "recovering_from_a_caesarean",
+      "name": "Recovering from a Caesarean",
+      "context": "Recovery process, pain relief, incision care, returning to activities",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "skin_to_skin_contact_with_newborn",
+      "name": "Skin-to-skin contact with newborn",
+      "context": "Emotional bonding, soothing, breastfeeding assistance",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "hospital_and_birthing_centre_stay",
+      "name": "Hospital and birthing centre stay",
+      "context": "Duration of stay, rooming-in, car seat, vaccination counselor",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "newborn_care",
+      "name": "Newborn care",
+      "context": "Vitamin K shot, antibiotic ointment, preventive care, health professionals",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "newborn_physical_examination",
+      "name": "Newborn physical examination",
+      "context": "Health check, potential issues, hospital stay",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "neonatal_screening_early_detection",
+      "name": "Neonatal screening, early detection",
+      "context": "Blood screening, urine screening, rare diseases, health risks",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "unexpected_birth_complications_premature_baby",
+      "name": "Unexpected birth complications, premature baby",
+      "context": "Health problems, hospitalization, premature birth, adjusting to new reality",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "premature_baby_care_neonatal_intensive_care",
+      "name": "Premature baby care, neonatal intensive care",
+      "context": "Incubator, phototherapy, intravenous solution, breathing assistance, feeding support",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "care_for_late_preterm_babies_feeding_support_phototherapy",
+      "name": "Care for late preterm babies, feeding support, phototherapy",
+      "context": "Late preterm, feeding help, jaundice, breathing assistance",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "coping_with_baby_s_hospitalization_support_asking_questions_mental_health",
+      "name": "Coping with baby’s hospitalization, support, asking questions, mental health",
+      "context": "Guilt, asking questions, emotional support, rest, psychological help",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "hospital_stay_breastfeeding_skin_to_skin_parental_support",
+      "name": "Hospital stay, breastfeeding, skin-to-skin, parental support",
+      "context": "Coping with baby’s hospitalization, skin-to-skin, rooming-in, milk production",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "expressing_milk_breastfeeding_milk_production_premature_baby_care",
+      "name": "Expressing milk, breastfeeding, milk production, premature baby care",
+      "context": "Expressing milk when baby can't breastfeed, using breast pumps, supporting milk production, adding supplements",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "hospital_visits_siblings_newborn_care_family_communication",
+      "name": "Hospital visits, siblings, newborn care, family communication",
+      "context": "Managing hospital visits and supporting siblings during newborn hospitalization",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "loss_of_newborn_grief_coping_with_loss",
+      "name": "Loss of newborn, grief, coping with loss",
+      "context": "Coping with the loss of a newborn, particularly in the case of premature birth or birth defects.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "grief_baby_loss_mourning_process_emotional_healing",
+      "name": "Grief, baby loss, mourning process, emotional healing",
+      "context": "Coping with the emotional aftermath of losing a baby, including the different grieving processes.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "postpartum_recovery",
+      "name": "Postpartum Recovery",
+      "context": "Recovery after childbirth, signs of complications, when to seek medical help",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "lochia_and_postpartum_bleeding",
+      "name": "Lochia and Postpartum Bleeding",
+      "context": "Blood loss after childbirth, passing clots, changes in discharge color and texture, use of sanitary pads",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "postpartum_hygiene",
+      "name": "Postpartum Hygiene",
+      "context": "Hygiene tips after childbirth, care after vaginal and caesarean delivery",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "postpartum_stitches_care",
+      "name": "Postpartum Stitches Care",
+      "context": "Care for stitches after vaginal or caesarean delivery",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "postpartum_bowel_movements",
+      "name": "Postpartum Bowel Movements",
+      "context": "Dealing with constipation after vaginal or caesarean delivery",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "postpartum_urinary_and_pelvic_floor_care",
+      "name": "Postpartum Urinary and Pelvic Floor Care",
+      "context": "Urine leakage, pelvic floor recovery, and perineum health after childbirth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "postpartum_fatigue",
+      "name": "Postpartum Fatigue",
+      "context": "Recovery time, energy levels, and the importance of self-care after childbirth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "postpartum_physical_activity",
+      "name": "Postpartum Physical Activity",
+      "context": "Resuming exercise after childbirth, gradual increase in activity, importance of listening to your body",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "postpartum_weight_loss",
+      "name": "Postpartum Weight Loss",
+      "context": "Gradual weight loss after childbirth, importance of patience, balanced diet, and active lifestyle",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "postpartum_mood_swings",
+      "name": "Postpartum Mood Swings",
+      "context": "Baby blues, tips for coping, signs of depression",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "postpartum_depression",
+      "name": "Postpartum Depression",
+      "context": "Symptoms, signs, and when to seek help",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "postpartum_depression_in_men",
+      "name": "Postpartum Depression in Men",
+      "context": "Symptoms and seeking support",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "postpartum_sexuality",
+      "name": "Postpartum Sexuality",
+      "context": "Sexual desire and intimacy after childbirth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "birth_control_methods",
+      "name": "Birth Control Methods",
+      "context": "Contraceptive options, assessment with healthcare professional, effectiveness",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "contraceptive_implants",
+      "name": "Contraceptive Implants",
+      "context": "Timing for starting contraceptive implants after birth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "hormonal_iud",
+      "name": "Hormonal IUD",
+      "context": "Timing for starting hormonal IUD after birth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "copper_iud",
+      "name": "Copper IUD",
+      "context": "Timing for starting copper IUD after birth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "contraceptive_injection",
+      "name": "Contraceptive injection",
+      "context": "Timing for starting contraceptive injection",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "progestin_only_pill",
+      "name": "Progestin-only pill",
+      "context": "Timing for starting progestin-only pill",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "combined_hormonal_contraceptives",
+      "name": "Combined hormonal contraceptives",
+      "context": "Timing for starting combined hormonal contraceptives",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "diaphragm_cervical_cap",
+      "name": "Diaphragm, Cervical cap",
+      "context": "Timing for starting diaphragm and cervical cap after birth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "condom",
+      "name": "Condom",
+      "context": "Timing for starting condom use after birth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "hormonal_contraceptives_and_milk_production",
+      "name": "Hormonal contraceptives and milk production",
+      "context": "Effects of hormonal contraceptives on breastfeeding",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "emergency_contraception",
+      "name": "Emergency contraception",
+      "context": "Emergency contraception methods, breastfeeding considerations",
+      "priority": "high",
+      "requires_doctor": true
+    },
+    {
+      "id": "fetal_position",
+      "name": "Fetal position",
+      "context": "Baby's position after birth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_size_and_weight",
+      "name": "Baby size and weight",
+      "context": "Full-term baby weight, weight loss after birth",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "newborn_skin",
+      "name": "Newborn skin",
+      "context": "Skin color, mottling, vernix caseosa, and sensitivity",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "newborn_eyes",
+      "name": "Newborn eyes",
+      "context": "Eye color, tear production, changes",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_head_development",
+      "name": "Baby head development",
+      "context": "Neck, skull, fontanels, and head shape",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "swollen_breasts_in_newborns",
+      "name": "Swollen breasts in newborns",
+      "context": "Baby, breast swelling, milk production",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "newborn_genital_care",
+      "name": "Newborn genital care",
+      "context": "Genital development, labia minora, testicles, foreskin, circumcision",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "newborn_skin_spots",
+      "name": "Newborn skin spots",
+      "context": "Red spots, bluish marks, temporary vs. permanent marks",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_sneezing",
+      "name": "Baby sneezing",
+      "context": "Normal sneezing, nasal development, and breathing",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_hiccups",
+      "name": "Baby hiccups",
+      "context": "Hiccups after feeding, harmless",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_warmth",
+      "name": "Baby warmth",
+      "context": "Room temperature, comfort, and blankets",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_urine",
+      "name": "Baby urine",
+      "context": "Urine color, frequency, hydration",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_stools",
+      "name": "Baby stools",
+      "context": "Stool frequency, color, and consistency",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_crying",
+      "name": "Baby crying",
+      "context": "Understanding and soothing your baby's crying",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "excessive_crying_colic",
+      "name": "Excessive crying (colic)",
+      "context": "Understanding and managing colic in babies",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "soothing_techniques_for_crying_baby",
+      "name": "Soothing techniques for crying baby",
+      "context": "Baby's needs, soothing methods, professional consultation",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "coping_with_excessive_crying",
+      "name": "Coping with excessive crying",
+      "context": "Feeling overwhelmed, taking a break, seeking help",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "breath_holding_spells",
+      "name": "Breath-holding spells",
+      "context": "Breath-holding spell, turning blue, reassurance",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sucking_reflex_pacifier_use",
+      "name": "Sucking reflex, pacifier use",
+      "context": "Sucking reflex, pacifier, thumb-sucking, dental concerns",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "choosing_a_pacifier_safety",
+      "name": "Choosing a pacifier, safety",
+      "context": "Pacifier selection, age-appropriate, teething, safety concerns",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "cleaning_pacifier_safety",
+      "name": "Cleaning pacifier, safety",
+      "context": "Pacifier disinfection, safety checks, wear and tear",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_touch_communication_massage",
+      "name": "Baby touch, communication, massage",
+      "context": "Importance of touch, baby massage, soothing techniques",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_massage_technique_soothing",
+      "name": "Baby massage, technique, soothing",
+      "context": "Steps for baby massage, comfort, safety precautions",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_s_senses_taste_smell_bonding",
+      "name": "Baby's senses, taste, smell, bonding",
+      "context": "Sense of smell and taste in newborns, bonding through scent",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_s_hearing_sound_sensitivity_hearing_test",
+      "name": "Baby's hearing, sound sensitivity, hearing test",
+      "context": "Newborn's ability to hear, sensitivity to familiar sounds, evaluating hearing",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_s_eyesight_visual_development_communication_through_sight",
+      "name": "Baby's eyesight, visual development, communication through sight",
+      "context": "Baby's ability to see, visual preferences, development milestones",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_sleep_safety_sleeping_position_safe_sleep_environment",
+      "name": "Baby sleep safety, sleeping position, safe sleep environment",
+      "context": "Proper sleeping position, safe sleep practices, crib safety",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sleeping_with_baby_safety",
+      "name": "Sleeping with Baby, Safety",
+      "context": "Sharing a bed, accidents, safe sleep practices",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sleeping_away_from_home_travel_safety",
+      "name": "Sleeping Away from Home, Travel Safety",
+      "context": "Safe sleep practices, temporary sleeping arrangements, stroller, car seat",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sudden_infant_death_syndrome_sids_infant_sleep_safety",
+      "name": "Sudden Infant Death Syndrome (SIDS), Infant Sleep Safety",
+      "context": "SIDS risk factors, safe sleep recommendations, breastfeeding, smoking",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "flat_head_positional_plagiocephaly_infant_sleep",
+      "name": "Flat Head, Positional Plagiocephaly, Infant Sleep",
+      "context": "Preventing flat head, positional plagiocephaly, soft skull bones",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_sleep_sleep_cycles_newborn_sleep_patterns",
+      "name": "Baby Sleep, Sleep Cycles, Newborn Sleep Patterns",
+      "context": "Sleep cycles, agitated sleep, feeding encouragement",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_sleep_4_month_sleep_patterns_self_soothing",
+      "name": "Baby Sleep, 4-Month Sleep Patterns, Self-Soothing",
+      "context": "Sleep duration, self-soothing, feeding habits",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "bedtime_routine_baby_sleep_self_soothing",
+      "name": "Bedtime Routine, Baby Sleep, Self-Soothing",
+      "context": "Bedtime actions, establishing a routine, self-soothing",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sleeping_through_the_night_baby_sleep_sleep_patterns",
+      "name": "Sleeping Through the Night, Baby Sleep, Sleep Patterns",
+      "context": "Sleep duration, baby sleep rhythm, nighttime feeding",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sleep_after_6_months_separation_anxiety_baby_sleep_patterns",
+      "name": "Sleep After 6 Months, Separation Anxiety, Baby Sleep Patterns",
+      "context": "Night waking, separation anxiety, reassuring baby",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_sleep_sleep_training_night_waking_bedtime_routine",
+      "name": "Baby Sleep, Sleep Training, Night Waking, Bedtime Routine",
+      "context": "Going back to sleep, sleep training methods, health check, improving bedtime routine",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "toddler_sleep_napping_sleep_duration",
+      "name": "Toddler Sleep, Napping, Sleep Duration",
+      "context": "Sleep patterns, nap transitions, individual sleep needs",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "sleep_problems_separation_anxiety_bedtime_routine",
+      "name": "Sleep Problems, Separation Anxiety, Bedtime Routine",
+      "context": "Crying at bedtime, separation anxiety, reassurance strategies",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "nightmares_night_terrors_reassurance_child_sleep",
+      "name": "Nightmares, Night Terrors, Reassurance, Child Sleep",
+      "context": "Nightmares, night terrors, and ways to handle them in children.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "disturbed_sleep_bedtime_routine_child_sleep_health_professional",
+      "name": "Disturbed Sleep, Bedtime Routine, Child Sleep, Health Professional",
+      "context": "Guidelines for identifying disturbed sleep in children and when to seek help.",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "child_bonding_and_confidence",
+      "name": "Child bonding and confidence",
+      "context": "Building trust, attachment, responding to baby's needs, confidence development",
+      "priority": "medium",
+      "requires_doctor": false
+    },
+    {
+      "id": "baby_temperament_and_individual_differences",
+      "name": "Baby temperament and individual differences",
+      "context": "Baby character, reactions, mood, energy, adaptability, sensitivity",
+      "priority": "medium",
+      "requires_doctor": false
+    }
+  ]
+}
