@@ -1,0 +1,3754 @@
+{
+  "dangerous_medications": [
+    {
+      "patterns": [
+        "malaria and pregnancy"
+      ],
+      "substance": "malaria",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "malaria, a parasitic infection transmitted by mosquitoes, is one of the most devastating infectious diseases, killing more than 1 million people annually. pregnant women infected with malaria typicall..."
+    },
+    {
+      "patterns": [
+        "back pain during pregnancy"
+      ],
+      "substance": "back",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "it is very common to experience backache or back pain during pregnancy, especially in the early stages. this is due to the natural softening and stretching of ligaments in your body as it prepares for..."
+    },
+    {
+      "patterns": [
+        "ectopic pregnancy"
+      ],
+      "substance": "ectopic",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "an ectopic pregnancy occurs when a fertilized egg implants outside the womb, typically in a fallopian tube. this situation poses health risks and cannot develop into a viable pregnancy. treatment usua..."
+    },
+    {
+      "patterns": [
+        "avoidances during pregnancy"
+      ],
+      "substance": "avoidances",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "during pregnancy, it's crucial to avoid substances like alcohol, drugs, and cigarettes to protect the health of your baby. it's important to refrain from using alcohol, drugs, and cigarettes during pr..."
+    },
+    {
+      "patterns": [
+        "medication use during pregnancy"
+      ],
+      "substance": "medication",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "it is generally advised to avoid over-the-counter medications during pregnancy unless they have been recommended or prescribed by your doctor. during pregnancy, it's generally safer to avoid over-the-..."
+    },
+    {
+      "patterns": [
+        "missed contraceptive pill"
+      ],
+      "substance": "missed",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "take the pill as soon as you remember and then continue with the rest as directed to you. if you miss a contraceptive pill, take it as soon as possible and continue with your regular schedule. it's im..."
+    },
+    {
+      "patterns": [
+        "placenta, umbilical_cord"
+      ],
+      "substance": "placenta,",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "the placenta starts growing as soon as the fertilized egg embeds itself in the uterus and is connected to the baby by the umbilical cord. the placenta and umbilical cord supply oxygen and nutrients to..."
+    },
+    {
+      "patterns": [
+        "drug use during pregnancy"
+      ],
+      "substance": "drug",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "pregnant women are strongly advised not to use any drugs, as their effects on an unborn baby can vary based on the type of drug, the amount consumed, its potency, and the timing and method of use. add..."
+    },
+    {
+      "patterns": [
+        "lactose intolerance and pregnancy"
+      ],
+      "substance": "lactose",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "if you are lactose intolerant, there are various options to maintain proper nutrition during pregnancy. lactose-free milk, yogurt, and cheese are readily available and provide similar benefits as regu..."
+    },
+    {
+      "patterns": [
+        "coffee and caffeinated beverages"
+      ],
+      "substance": "coffee",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "during pregnancy, it is recommended not to exceed 300 mg of caffeine per day, which equals no more than two cups of coffee (8 oz each) or three espressos (1 oz each). caffeine is also found in tea, ic..."
+    },
+    {
+      "patterns": [
+        "vaginal swabs and sti screening"
+      ],
+      "substance": "vaginal",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "vaginal swabs during pregnancy are recommended to screen for sexually transmitted infections (stis) like chlamydia and gonorrhoea, as these can go undetected and affect both the mother and baby. the s..."
+    },
+    {
+      "patterns": [
+        "pregnancy, medication, natural health products, health consultation"
+      ],
+      "substance": "pregnancy,",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "if you are pregnant or planning to become pregnant and are using prescription or over-the-counter medications or natural health products, it’s important to consult your healthcare provider. they can a..."
+    },
+    {
+      "patterns": [
+        "pregnancy, medication, health consultation"
+      ],
+      "substance": "pregnancy,",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "if you find out you're pregnant and are currently taking medication, it's important to consult a doctor or pharmacist right away. they can guide you on whether to continue, adjust, or stop your treatm..."
+    },
+    {
+      "patterns": [
+        "over-the-counter medication during pregnancy"
+      ],
+      "substance": "over-the-counter",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "some over-the-counter medications can be used for short periods during pregnancy, but others may cause complications. it’s important to consult a pharmacist or other health professional before using a..."
+    },
+    {
+      "patterns": [
+        "natural health products during pregnancy"
+      ],
+      "substance": "natural",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "natural health products, including plants, essential oils, supplements, vitamins, and minerals, should be used with caution during pregnancy. some of these products, or their ingredients, may pose ris..."
+    },
+    {
+      "patterns": [
+        "back pain"
+      ],
+      "substance": "back",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "back pain during pregnancy, affecting around 50% of women, is often caused by lordosis (the forward arch of the spine due to abdominal weight) and ligamentous hyperlaxity (loose ligaments). to manage ..."
+    },
+    {
+      "patterns": [
+        "common health problems during pregnancy"
+      ],
+      "substance": "common",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "during pregnancy, you may encounter common health problems like headaches, colds, gastroenteritis, and other infections, which may be more frequent or troublesome. most of these issues can still be tr..."
+    },
+    {
+      "patterns": [
+        "fever management during pregnancy"
+      ],
+      "substance": "fever",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "if your fever is between 38°c and 38.4°c and your condition is stable, you can wait up to 24 hours to see if it improves. however, consult a health professional if your fever lasts more than 24 hours,..."
+    },
+    {
+      "patterns": [
+        "ectopic pregnancy"
+      ],
+      "substance": "ectopic",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "an ectopic pregnancy occurs when the embryo implants itself outside the uterus. this type of pregnancy cannot continue to term, and a medication or surgical abortion is typically required for treatmen..."
+    },
+    {
+      "patterns": [
+        "breastfeeding and health"
+      ],
+      "substance": "breastfeeding",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "breastfeeding offers numerous health benefits for both the baby and mother. for the baby, breast milk provides antibodies and other protective substances that boost the immune system and reduce the ri..."
+    },
+    {
+      "patterns": [
+        "breastfeeding accessories"
+      ],
+      "substance": "breastfeeding",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "there are many breastfeeding accessories available, such as breast pumps, nursing bras, pillows, and pads, but none are essential for successful breastfeeding. nursing pads—either reusable or disposab..."
+    },
+    {
+      "patterns": [
+        "what to bring to the hospital or birthing centre"
+      ],
+      "substance": "what",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "when preparing for your hospital or birthing centre stay, ensure you bring essential documents like your health insurance card, hospital card, pregnancy notebook, and birth plan. pack comfortable clot..."
+    },
+    {
+      "patterns": [
+        "what to bring for the partner and baby"
+      ],
+      "substance": "what",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "the partner should pack comfortable clothes, shoes, and pyjamas, as well as a pillow, toiletries, and reading material. if they wish to join in the whirlpool during labour, a bathing suit is useful. d..."
+    },
+    {
+      "patterns": [
+        "birth plan considerations"
+      ],
+      "substance": "birth",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "when preparing your birth plan, consider who you want with you during labour and the birth, and whether you'd like a doula to assist. it’s also helpful to know in advance which medical staff will be p..."
+    },
+    {
+      "patterns": [
+        "exams and interventions after birth"
+      ],
+      "substance": "exams",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "after birth, inquire about any exams, interventions, or medications recommended for you and your baby, and ask about their reasons, timing, and possible consequences. be prepared for unexpected situat..."
+    },
+    {
+      "patterns": [
+        "coping with labor pain"
+      ],
+      "substance": "coping",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "the pain of labor is unique and serves an important purpose—it signals the start of the opening process leading to the birth of your baby. the intensity of pain gradually increases, with stronger pain..."
+    },
+    {
+      "patterns": [
+        "additional pain relief techniques"
+      ],
+      "substance": "additional",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "additional techniques for managing childbirth pain include sterile water injections under the skin and tens machines for electrical stimulation of painful areas; you can inquire about these options fr..."
+    },
+    {
+      "patterns": [
+        "delivery of placenta"
+      ],
+      "substance": "delivery",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "after your baby is born, the delivery isn't over as the placenta still needs to be delivered. contractions will continue for a little while to expel the placenta. once delivered, your uterus will keep..."
+    },
+    {
+      "patterns": [
+        "methods of inducing labour"
+      ],
+      "substance": "methods",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "labour can be induced through various methods, depending on factors such as cervix ripeness and whether it's a first delivery. to prepare the cervix, hormonal treatments may be used, either vaginally ..."
+    },
+    {
+      "patterns": [
+        "inducing or stimulating labour"
+      ],
+      "substance": "inducing",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "monitoring is used when inducing or stimulating labour with drugs to ensure the baby's well-being and to assess the frequency of contractions. this monitoring continues until the baby is born...."
+    },
+    {
+      "patterns": [
+        "pain medication options"
+      ],
+      "substance": "pain",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "in hospitals, pain medication options during labor may include an epidural, narcotics, nitrous oxide gas, or a pudendal nerve block. it's important to ask in advance which options are available at you..."
+    },
+    {
+      "patterns": [
+        "epidural anaesthesia - pre-procedure & effects"
+      ],
+      "substance": "epidural",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "before receiving an epidural, you will be connected to an intravenous (iv) line, which will remain in place until the medication wears off. a continuous fetal monitor is usually applied, especially if..."
+    },
+    {
+      "patterns": [
+        "narcotics for pain relief"
+      ],
+      "substance": "narcotics",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "narcotics are analgesics that can be administered via injection into a muscle or vein to relieve pain during the early stages of labor. they reduce pain but do not eliminate it completely. as labor pr..."
+    },
+    {
+      "patterns": [
+        "caesarean consequences"
+      ],
+      "substance": "caesarean",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "short-term effects of a caesarean include abdominal and pelvic pain requiring medication, difficulty urinating, potential breastfeeding difficulties, a longer hospital stay, and a longer recovery comp..."
+    },
+    {
+      "patterns": [
+        "newborn care"
+      ],
+      "substance": "newborn",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "during your hospital or birthing centre stay, the nurses, doctors, or midwives will provide essential care to ensure your newborn's well-being, including preventive measures like administering a vitam..."
+    },
+    {
+      "patterns": [
+        "postpartum depression in men"
+      ],
+      "substance": "postpartum",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "up to 1 in 10 men experience depression after the birth of a child. while men may feel similar emotions to women, they might express their distress in different ways. signs of depression in men can in..."
+    },
+    {
+      "patterns": [
+        "birth control methods"
+      ],
+      "substance": "birth",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "when choosing a birth control method, it's important to consider your personal preferences and situation, which should be assessed with a healthcare professional, either at the end of pregnancy or bef..."
+    },
+    {
+      "patterns": [
+        "progestin-only pill"
+      ],
+      "substance": "progestin-only",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "you can start using the progestin-only pill any time after giving birth, as there are no specific restrictions, assuming no contraindications...."
+    },
+    {
+      "patterns": [
+        "combined hormonal contraceptives"
+      ],
+      "substance": "combined",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "you can start combined hormonal contraceptives (pills, patch, or vaginal ring) six weeks after giving birth. however, depending on your individual situation, your healthcare provider may recommend sta..."
+    },
+    {
+      "patterns": [
+        "hormonal contraceptives and milk production"
+      ],
+      "substance": "hormonal",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "hormonal contraceptives typically do not affect milk quality or baby health. however, combined hormonal contraceptives may cause a slight drop in milk production. if this occurs, consult a lactation c..."
+    },
+    {
+      "patterns": [
+        "emergency contraception"
+      ],
+      "substance": "emergency",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "emergency oral contraception (eoc), also known as the morning after pill, is effective up to five days after unprotected or poorly protected sex. it can be used at any time after vaginal delivery or c..."
+    },
+    {
+      "patterns": [
+        "soothing techniques for crying baby"
+      ],
+      "substance": "soothing",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "to soothe a crying baby, ensure her needs are met and check for any concerning signs. you can try calming techniques such as turning down the lights, playing soft music, massaging or touching her, off..."
+    },
+    {
+      "patterns": [
+        "baby sleep safety, sleeping position, safe sleep environment"
+      ],
+      "substance": "baby",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "newborns should always sleep on their back. once they can turn over on their own, they can sleep in their preferred position without risk. the sleeping environment should include a firm mattress in a ..."
+    },
+    {
+      "patterns": [
+        "sleeping with baby, safety"
+      ],
+      "substance": "sleeping",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "it’s not recommended to sleep with your baby, especially on couches or furniture like upholstered chairs, or if you’ve been drinking, taking medication that makes you drowsy, or are extremely tired. i..."
+    },
+    {
+      "patterns": [
+        "sleeping away from home, travel safety"
+      ],
+      "substance": "sleeping",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "when away from home, always ensure your baby sleeps in a safe place. never put your baby to bed alone in an adult bed or use pillows. if you don't have a crib, a blanket on the floor can be a temporar..."
+    },
+    {
+      "patterns": [
+        "general information"
+      ],
+      "substance": "general",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "eating well is one of the best things you can do during pregnancy. good nutrition helps you handle the extra demands on your body as your pregnancy progresses. the goal is to balance getting enough nu..."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 15"
+      ],
+      "substance": "2nd",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "week 15 -- baby: your baby, from head to heel, is as long as a large russet potato -- 6.25 inches. they're covered by very fine hair, called lanugo, which is usually shed by birth. eyebrows and hair o..."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 20"
+      ],
+      "substance": "2nd",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "week 20 -- baby: your baby can hear sounds by now -- your voice, heart, and your stomach growling, as well as sounds outside your body. the baby will cover its ears with its hands if a loud sound is m..."
+    },
+    {
+      "patterns": [
+        "labor & delivery medicine and treatments during labor"
+      ],
+      "substance": "labor",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "pain treatments -- just as the amount of time in labor varies, the amount of pain women experience is different, too. the position and size of your baby and strength of your contractions can influence..."
+    },
+    {
+      "patterns": [
+        "gestational diabetes - treatment"
+      ],
+      "substance": "gestational",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "treatment -- your health care provider or midwife will determine your specific treatment plan for gestational diabetes based on:\nage, overall health and medical history\ncondition and the severity of t..."
+    },
+    {
+      "patterns": [
+        "early symptoms of pregnancy - fatigue"
+      ],
+      "substance": "early",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "fatigue - overwhelming tiredness is common in early pregnancy. this is most likely caused by the massive increase in the sex hormone progesterone. progesterone is needed to maintain the pregnancy and ..."
+    },
+    {
+      "patterns": [
+        "other symptoms of pregnancy - headaches"
+      ],
+      "substance": "other",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "headaches - contact your gp or midwife if you have a headache during pregnancy that is not relieved by paracetamol (such as panadol), especially in the second half of pregnancy. a persistent headache ..."
+    },
+    {
+      "patterns": [
+        "other symptoms of pregnancy - indigestion and heartburn"
+      ],
+      "substance": "other",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "heartburn and indigestion - heartburn, reflux or indigestion is the pain and discomfort associated with acid from the stomach entering and ‘burning’ the oesophagus.indigestion is more common during pr..."
+    },
+    {
+      "patterns": [
+        "first trimester pregnancy symptoms : nausea and vomiting"
+      ],
+      "substance": "first",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "when to call? - if you don’t see improvement, you can ask your doctor or midwife about safe anti-nausea medications. if your symptoms are bad enough that you can’t eat or drink for 24 hours, go to the..."
+    },
+    {
+      "patterns": [
+        "second trimester pregnancy symptoms : round ligament pain"
+      ],
+      "substance": "second",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "what to do? - using a belly band or pregnancy support belt can reduce stress on these ligaments by supporting the back and the uterus. using a pregnancy pillow or placing a pillow under your belly whe..."
+    },
+    {
+      "patterns": [
+        "third trimester pregnancy symptoms : heartburn"
+      ],
+      "substance": "third",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "what to do? - don’t lie down immediately after eating. allow at least 60 minutes for your food to digest. avoid acidic foods and eat smaller meals more often throughout the day, especially before bed...."
+    },
+    {
+      "patterns": [
+        "pregnancy risks high blood pressure"
+      ],
+      "substance": "pregnancy",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "high blood pressure during pregnancy can lead to placental complications and slowed fetal growth. if left untreated, severe hypertension may cause dangerous seizures, stroke and even death in the moth..."
+    },
+    {
+      "patterns": [
+        "pregnancy risks pre-eclampsia"
+      ],
+      "substance": "pregnancy",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "pre-eclampsia (formerly called toxemia) is characterized by pregnancy-induced high blood pressure. this condition is usually accompanied by protein in the urine and may cause swelling due to fluid ret..."
+    },
+    {
+      "patterns": [
+        "pregnancy risks toxoplasmosis"
+      ],
+      "substance": "pregnancy",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "toxoplasmosis is an infection caused by a single-celled parasite called toxoplasma gondii (t. gondii). although many people may have toxoplasma infection, very few exhibit symptoms because the immune ..."
+    },
+    {
+      "patterns": [
+        "pregnancy risks hiv"
+      ],
+      "substance": "pregnancy",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "if you have hiv, you have a one in four chance of infecting your fetus with the virus if you are not on medication. aids is caused by hiv. this virus kills or impairs cells of the immune system and pr..."
+    },
+    {
+      "patterns": [
+        "pregnancy risks herpes"
+      ],
+      "substance": "pregnancy",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "herpes is a chronic, sexually transmitted disease caused by the herpes simplex virus (hsv). herpes infections can cause blisters and ulcers on the mouth or face (oral herpes), or in the genital area (..."
+    },
+    {
+      "patterns": [
+        "health problems during pregnancy gestational diabetes"
+      ],
+      "substance": "health",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "gestational diabetes occurs when blood sugar levels are found to be too high during pregnancy. the exact number of women affected by gestational diabetes is unknown because of different diagnostic cri..."
+    },
+    {
+      "patterns": [
+        "health problems during pregnancy morning sickness"
+      ],
+      "substance": "health",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "some women experience severe, persistent nausea and vomiting during pregnancy beyond the typical \"morning sickness.\" medication may be prescribed to help with the nausea. women with hyperemesis gravid..."
+    },
+    {
+      "patterns": [
+        "effects of medication, drugs or substances during pregnancy"
+      ],
+      "substance": "effects",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "alcohol and other drugs and medications can cause harm to your baby by:\ninterfering with normal growth and development, impacting on the growth of baby’s organs, impacting on the placenta which is a s..."
+    },
+    {
+      "patterns": [
+        "effects of medication, drugs or substances during pregnancy depends on"
+      ],
+      "substance": "effects",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "the potential for harm to the pregnancy and unborn baby depends on a range of factors that include:\nthe type of drug or medication taken, how the drug or medication is taken, the size of the dose, how..."
+    },
+    {
+      "patterns": [
+        "effects of medication, drugs or substances during pregnancy types"
+      ],
+      "substance": "effects",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "harmful drugs, substances and medications\nsome drugs, substances or medications may be harmful during pregnancy, depending on the amount and frequency of use. these include:\nmedicines – including some..."
+    },
+    {
+      "patterns": [
+        "birth abnormalities and medicines taken during pregnancy:"
+      ],
+      "substance": "birth",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "the risk of a birth abnormality for any baby is about 4 per cent, regardless of the circumstances during pregnancy. this means that even a woman who strictly avoids drugs and medications while pregnan..."
+    },
+    {
+      "patterns": [
+        "pregnancy risk classification for medicines:"
+      ],
+      "substance": "pregnancy",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "medicines in australia are given a risk category by the australian drug evaluation committee for drugs used in pregnancy, according to their safety information. this category applies only to recommend..."
+    },
+    {
+      "patterns": [
+        "illegal drugs and pregnancy:"
+      ],
+      "substance": "illegal",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "knowledge on the effects of illegal drugs during pregnancy is limited. substances with some known effects include:\nmethamphetamines and amphetamines – increased risk of low birth weight, birth defects..."
+    },
+    {
+      "patterns": [
+        "recommendations for use of medication, drugs and substances during pregnancy"
+      ],
+      "substance": "recommendations",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "limit yourself to less than 200 mg of caffeine per day (which roughly equates to one espresso-style coffee or 2 cups of instant coffee per day, or 4 cups of medium strength tea or hot chocolate per da..."
+    },
+    {
+      "patterns": [
+        "ibuprofen during pregnancy"
+      ],
+      "substance": "ibuprofen",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "ibuprofen is not usually recommended in pregnancy, especially after 20 weeks. this is because it can affect your baby's circulation and kidneys. a short course of ibuprofen (up to 3 days) may be ok, b..."
+    },
+    {
+      "patterns": [
+        "aspirin during pregnancy"
+      ],
+      "substance": "aspirin",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "high dose aspirin is not recommended for pain relief in pregnancy as it may affect the baby’s circulation, especially if taken for long periods of time after 30 weeks. paracetamol is recommended as th..."
+    },
+    {
+      "patterns": [
+        "takeisotretinon, co-cyprindiol during pregnancy"
+      ],
+      "substance": "takeisotretinon,",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "these medications are used to treat acne. it is not safe to takeisotretinon or co-cyprindiol during pregnancy. if you find out that you are pregnant during treatment with isotretinoin capsules, stop t..."
+    },
+    {
+      "patterns": [
+        "sodium valproate during pregnancy"
+      ],
+      "substance": "sodium",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "this is used to treat epilepsy or bipolar disorder. sometimes is it used to prevent migraines.sodium valproate is not recommended in pregnancy because it can cause problems for a baby's development, i..."
+    },
+    {
+      "patterns": [
+        "anticoagulants during pregnancy"
+      ],
+      "substance": "anticoagulants",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "anticoagulants, such as warfarin, are medicines that help prevent blood clots. warfarin can cause birth defects or excessive bleeding from the placenta or foetus. the newer anticoagulant medicines api..."
+    },
+    {
+      "patterns": [
+        "st john’s wort during pregnancy"
+      ],
+      "substance": "st",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "speak to your gp or midwife as soon as possible if you are on anti-depressants and are planning to get pregnant or if you have found out that you are pregnant. don’t stop taking medication without spe..."
+    },
+    {
+      "patterns": [
+        "cough and cold remedies during pregnancy"
+      ],
+      "substance": "cough",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "cough and cold remedies often contain a mixture of ingredients so always check what is in them. you can take: home-made hot honey and lemon drink (over-the-counter cold and flu drinks be aware that th..."
+    },
+    {
+      "patterns": [
+        "to help prevent constipation during pregnancy"
+      ],
+      "substance": "to",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "changing hormone levels in your body can cause constipation in pregnancy. to help prevent constipation, you can: eat foods that are high in fibre, such as wholemeal breads and cereals, fruit and veget..."
+    },
+    {
+      "patterns": [
+        "loratadine during pregnancy"
+      ],
+      "substance": "loratadine",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "loratadine is usually recommended if you need to take an antihistamine in pregnancy. but speak to your doctor before taking any antihistamines. it is not clear whether it is safe to take any type of d..."
+    },
+    {
+      "patterns": [
+        "indigestion during pregnancy"
+      ],
+      "substance": "indigestion",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "indigestion is common in pregnancy. try to: eat healthily eat small meals often, rather than larger meals 3 times a day limit your caffeine intake avoid spicy food do not smoke do not drink alcohol. y..."
+    },
+    {
+      "patterns": [
+        "headache and backache during pregnancy"
+      ],
+      "substance": "headache",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "pain, such as headache or backache headaches are common in early pregnancy and can be caused by dehydration. try drinking more water first. if that doesn’t help, you can take: paracetamol – but always..."
+    },
+    {
+      "patterns": [
+        "migraines during pregnancy"
+      ],
+      "substance": "migraines",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "migraines: speak to your gp or midwife if you have ongoing migraines. you may be able to take some medications for migraines, but not others. sumatriptan may be offered if paracetamol has not controll..."
+    },
+    {
+      "patterns": [
+        "diarrhoea during pregnancy"
+      ],
+      "substance": "diarrhoea",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "do not take any medication to stop diarrhoea in pregnancy, such as loperamide (imodium, dioraleze) without speaking to your gp, midwife or pharmacist first. this is because these medications are not u..."
+    },
+    {
+      "patterns": [
+        "contraceptives"
+      ],
+      "substance": "contraceptives",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "contraceptives are the name given to medicines and other devices that are used to prevent unwanted pregnancy. contraceptives may also be referred to as birth control.hormonal contraceptives consist of..."
+    },
+    {
+      "patterns": [
+        "types of contraceptives"
+      ],
+      "substance": "types",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "hormonal contraceptives are available as pills (oral contraceptives), injections, implants, intrauterine devices, patches, and vaginal rings.\nnonhormonal contraceptives include condoms, diaphragms, sp..."
+    },
+    {
+      "patterns": [
+        "best way to avoid pregnancy:"
+      ],
+      "substance": "best",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "there are different methods of contraception to avoid pregnancy including:\neveryday birth control pills\non-demand birth control pills\nintra uterine device – hormonal and non-hormonal (copper based)\nco..."
+    },
+    {
+      "patterns": [
+        "complications with surgical abortions"
+      ],
+      "substance": "complications",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "possible complications include:\ninfections\ncervical tears or lacerations\nuterine perforation\nbleeding\nretained tissue\nallergic reactions to medications used during the procedure\nif you had to have an ..."
+    },
+    {
+      "patterns": [
+        "types of abortion :"
+      ],
+      "substance": "types",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "a medical abortion is when a pill is taken in early pregnancy to abort the fetus. at the moment, there’s no evidence to show that medical abortions increase a woman’s risk of having problems with futu..."
+    },
+    {
+      "patterns": [
+        "care for yourself after an abortion: physical care"
+      ],
+      "substance": "care",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "physical care:\npain from cramping — similar to menstrual cramps — is common.\npeople should have a friend or family member take them home after the procedure. if possible, they may want to take the fol..."
+    },
+    {
+      "patterns": [
+        "pain or headache relief medicines:"
+      ],
+      "substance": "pain",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "high",
+      "warning": "acetaminophen (tylenol; category b) is the drug of choice for pain during pregnancy. it’s widely used with very few documented adverse effects.\naspirin and nonsteroidal anti-inflammatory drugs (nsaids..."
+    },
+    {
+      "patterns": [
+        "cold medications"
+      ],
+      "substance": "cold",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "cold medications are not well-studied for use during pregnancy. some doctors suggest trying to wait until after your 12th week to minimize any potential risks to your baby.\nsafe options include:\nplain..."
+    },
+    {
+      "patterns": [
+        "constipation:"
+      ],
+      "substance": "constipation:",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "stool softeners are generally considered safe during pregnancy. options include colace or surfak.\nlaxatives, like senokot, dulcolax, or milk of magnesia, may also help, but speak with your doctor befo..."
+    },
+    {
+      "patterns": [
+        "nausea and vomiting:"
+      ],
+      "substance": "nausea",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "morning sickness is common in the first trimester of pregnancy. treatment isn’t always needed. try home remedies, like eating small meals throughout the day or sipping ginger ale, before reaching for ..."
+    },
+    {
+      "patterns": [
+        "hemorrhoids:"
+      ],
+      "substance": "hemorrhoids:",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "hemorrhoids may develop during pregnancy due to swollen blood vessels or constipation.\nsafe treatment options include:\ntucks pads or other witch hazel pads\npreparation h\nanusol\nyou may want to try oth..."
+    },
+    {
+      "patterns": [
+        "safe medications include:"
+      ],
+      "substance": "safe",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "miconazole (monistat; category c)\nclotrimazole (lotrimin; category c)\nbutoconazole (femstat; category c)\nhome remedies and natural treatments are generally not recommended for yeast infections during ..."
+    },
+    {
+      "patterns": [
+        "difficulty sleeping:"
+      ],
+      "substance": "difficulty",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "safe medications for insomnia are those in the diphenhydramine (category b) family, including:\nsominex\nnytol\ndoxylamine succinate (unisom; category b) is another possibility that may also be used if y..."
+    },
+    {
+      "patterns": [
+        "high-risk pregnancy"
+      ],
+      "substance": "high-risk",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "a high-risk pregnancy is a pregnancy that involves increased health risks for the pregnant person, fetus or both. certain health conditions and your age (being over 35 or under 17 when pregnant) can m..."
+    },
+    {
+      "patterns": [
+        "most common fertility drugs are:"
+      ],
+      "substance": "most",
+      "safe_dose": "Consult healthcare provider for proper dosage",
+      "danger_level": "moderate",
+      "warning": "the most common fertility drugs are:\nclomifene citrate (clomid)\nmetformin.\ngonadotrophins.\nbromocriptine and cabergoline.\nantioxidants and vitamins...."
+    }
+  ],
+  "excessive_consumption": [
+    {
+      "patterns": [
+        "fatigue and weakness"
+      ],
+      "food": "fatigue",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "having lower red blood cells than normal, also called being anemic, can cause you to feel tired and weak. treating the underlying cause of anemia, typically by taking iron and folic supplements, can h..."
+    },
+    {
+      "patterns": [
+        "high blood pressure"
+      ],
+      "food": "high",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "high blood pressure during pregnancy could be caused by being overweight or obese, not getting enough physical activity, smoking, drinking alcohol, first-time pregnancy, a family history of pregnancy-..."
+    },
+    {
+      "patterns": [
+        "preeclampsia"
+      ],
+      "food": "preeclampsia",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "preeclampsia is a serious medical condition that can lead to preterm delivery and death. its cause is unknown, but some women are at an increased risk. risk factors include first pregnancies, preeclam..."
+    },
+    {
+      "patterns": [
+        "excessive vomiting during pregnancy"
+      ],
+      "food": "excessive",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "many women experience nausea or vomiting, often referred to as “morning sickness,” especially during the first 3 months of pregnancy. the cause is believed to be rapidly rising levels of a hormone cal..."
+    },
+    {
+      "patterns": [
+        "obesity during pregnancy complications"
+      ],
+      "food": "obesity",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "the heavier a woman is before she becomes pregnant, the greater her risk of pregnancy complications, including preeclampsia, gestational diabetes mellitus, stillbirth, and cesarean delivery. overweigh..."
+    },
+    {
+      "patterns": [
+        "hot sweats during pregnancy"
+      ],
+      "food": "hot",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "during pregnancy, it's normal for your body temperature to rise slightly, leading to hot sweats. sweating is your body's natural way of cooling down and regulating temperature to prevent overheating. ..."
+    },
+    {
+      "patterns": [
+        "dealing with morning sickness"
+      ],
+      "food": "dealing",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "dealing with morning sickness involves staying hydrated by drinking plenty of water and eating small, frequent meals. foods like rice, bananas, and cereal may be gentler on your stomach. it's advisabl..."
+    },
+    {
+      "patterns": [
+        "managing stress during pregnancy"
+      ],
+      "food": "managing",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "managing stress during pregnancy involves practicing deep breathing for relaxation, taking regular rests or breaks between chores, exercising, and maintaining a balanced diet. to cope with stress duri..."
+    },
+    {
+      "patterns": [
+        "caffeine consumption during pregnancy"
+      ],
+      "food": "caffeine",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "it is recommended to limit the consumption of caffeine-heavy drinks such as coffee and some processed teas during pregnancy. during pregnancy, it's advisable to limit the intake of caffeine, including..."
+    },
+    {
+      "patterns": [
+        "alcohol consumption during pregnancy"
+      ],
+      "food": "alcohol",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "it is not recommended to drink alcohol at all during pregnancy, including strong spirits like whiskey, and avoiding activities such as binge-drinking. even beer should be avoided due to potential risk..."
+    },
+    {
+      "patterns": [
+        "recommended foods during pregnancy"
+      ],
+      "food": "recommended",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "during pregnancy, it is recommended to maintain a healthy and balanced diet. avoid overeating and opt for multiple light meals throughout the day instead of large, infrequent meals. eat a healthy and ..."
+    },
+    {
+      "patterns": [
+        "headaches during pregnancy"
+      ],
+      "food": "headaches",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "headaches around the forehead during pregnancy may indicate high blood pressure. it's important to get your blood pressure checked and managed medically right away. managing headaches in the forehead ..."
+    },
+    {
+      "patterns": [
+        "early contractions during pregnancy"
+      ],
+      "food": "early",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "early contractions during pregnancy are not okay but are quite common. they can be caused by conditions like utis, malaria, high blood pressure, or other illnesses. it's crucial to get checked and tre..."
+    },
+    {
+      "patterns": [
+        "recurrent miscarriages"
+      ],
+      "food": "recurrent",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "experiencing multiple miscarriages after your first child is concerning. it could indicate a blood incompatibility issue with your baby. visit a healthcare facility with your partner to check your blo..."
+    },
+    {
+      "patterns": [
+        "walking during labor"
+      ],
+      "food": "walking",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "walking eases the intensity of labor and supports steady progress. yes, walking can help manage the intensity of labor and promote steady progress. walking is beneficial as it can ease labor intensity..."
+    },
+    {
+      "patterns": [
+        "drinking tea during labor"
+      ],
+      "food": "drinking",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "drinking tea helps keep you hydrated and supports steady uterine contractions, aiding labor progress. drinking tea can help maintain hydration and promote steady uterine contractions, which are benefi..."
+    },
+    {
+      "patterns": [
+        "hiv and pregnancy"
+      ],
+      "food": "hiv",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "there's a risk of transmission, but it's significantly reduced if you consistently take your arvs as prescribed. there is a risk, but it can be greatly minimized with proper adherence to antiretrovira..."
+    },
+    {
+      "patterns": [
+        "airway"
+      ],
+      "food": "airway",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "passages through which the air we breathe enters and \r\nleaves the body...."
+    },
+    {
+      "patterns": [
+        "allergic disorder"
+      ],
+      "food": "allergic",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "an allergy-related problem such as a food allergy, \r\nasthma, eczema, or allergic rhinitis...."
+    },
+    {
+      "patterns": [
+        "esophagus"
+      ],
+      "food": "esophagus",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "muscular tube that carries food from the mouth \r\nto the stomach...."
+    },
+    {
+      "patterns": [
+        "nutrients"
+      ],
+      "food": "nutrients",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "components of food, including vitamins, minerals, \r\nproteins, sugars, and fats...."
+    },
+    {
+      "patterns": [
+        "sodium"
+      ],
+      "food": "sodium",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "component of table salt that is also found in most \r\nprocessed foods..."
+    },
+    {
+      "patterns": [
+        "sudden infant death syndrome"
+      ],
+      "food": "sudden",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "the unexplainable sudden death of an apparently \r\nhealthy newborn under the age of one...."
+    },
+    {
+      "patterns": [
+        "trisomy"
+      ],
+      "food": "trisomy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "chromosomal abnormality that occurs when a \r\nchromosome pair has an extra chromosome. in the \r\ncase of trisomy 21, there are three chromosomes \r\non the 21st pair instead of two...."
+    },
+    {
+      "patterns": [
+        "uterine rupture"
+      ],
+      "food": "uterine",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "tearing of the uterine scar from a previous caesarean...."
+    },
+    {
+      "patterns": [
+        "sperm_production"
+      ],
+      "food": "sperm_production",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "men produce sperm starting at puberty, and sperm production continues throughout their lives until death...."
+    },
+    {
+      "patterns": [
+        "miscarriage"
+      ],
+      "food": "miscarriage",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "in about one out of every six pregnancies, the embryo may not develop, or the baby's heart may stop beating early on. the uterus will then stop growing and expel its contents, ending the pregnancy in ..."
+    },
+    {
+      "patterns": [
+        "first_trimester"
+      ],
+      "food": "first_trimester",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "in the first trimester, from conception to 14 weeks, the embryo undergoes significant development. at 5 weeks, the heart starts to beat. by 7 weeks, the head is larger than the rest of the body, arms ..."
+    },
+    {
+      "patterns": [
+        "heart_blood_vessels_lungs, pregnancy"
+      ],
+      "food": "heart_blood_vessels_lungs,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "during pregnancy, your heart rate may increase by up to 10 beats per minute, and your heart shifts slightly within your rib cage to accommodate the growing baby and expanding uterus. the volume of you..."
+    },
+    {
+      "patterns": [
+        "stretch marks, pregnancy"
+      ],
+      "food": "stretch",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "stretch marks often develop during the second half of pregnancy, primarily on the tummy, breasts, thighs, armpits, lower back, buttocks, and arms. they occur when the deeper layer of skin stretches as..."
+    },
+    {
+      "patterns": [
+        "hair products and treatments during pregnancy"
+      ],
+      "food": "hair",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "hair products and treatments, including dyes, colouring shampoos, highlights, and perms, are generally safe for pregnant women and their fetus. however, if you are exposed to these products regularly ..."
+    },
+    {
+      "patterns": [
+        "limiting exposure to insect repellents"
+      ],
+      "food": "limiting",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "to reduce exposure to insect repellents, consider applying them to your clothes instead of directly on your skin. additionally, wearing long pants and light-colored clothing can help protect against i..."
+    },
+    {
+      "patterns": [
+        "tanning salons"
+      ],
+      "food": "tanning",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "even though ultraviolet rays cannot reach the fetus, tanning salons are not recommended for pregnant women. the extreme heat you are exposed to during tanning sessions can significantly increase body ..."
+    },
+    {
+      "patterns": [
+        "physical activities"
+      ],
+      "food": "physical",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "being physically active during pregnancy is good for your physical and mental well-being. women who are active during pregnancy cope better with the physical changes of pregnancy, have more energy, an..."
+    },
+    {
+      "patterns": [
+        "discomfort during physical activity"
+      ],
+      "food": "discomfort",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "if you experience discomfort like shortness of breath, urinary leakage, or vaginal heaviness during physical activity, reduce intensity or switch activities. consult your prenatal care provider if you..."
+    },
+    {
+      "patterns": [
+        "smoking risks during pregnancy"
+      ],
+      "food": "smoking",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "smoking during pregnancy significantly harms fetal development and increases risks such as placental abruption, premature birth, low birth weight, stillbirth, and sudden infant death syndrome (sids). ..."
+    },
+    {
+      "patterns": [
+        "alcohol during pregnancy"
+      ],
+      "food": "alcohol",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "pregnant women are advised not to consume alcohol at any point during pregnancy. even small amounts of alcohol can have harmful effects, and the more alcohol consumed, the greater the potential harm t..."
+    },
+    {
+      "patterns": [
+        "harmful effects of alcohol during pregnancy"
+      ],
+      "food": "harmful",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "alcohol can have numerous harmful effects during pregnancy, including increasing the risk of miscarriage, hypertension, and placental abnormalities. it can also negatively affect the development of or..."
+    },
+    {
+      "patterns": [
+        "tips for avoiding alcohol during pregnancy"
+      ],
+      "food": "tips",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "it’s important to explain to your partner, family, and friends that you need to avoid alcohol during pregnancy, as their support will be crucial. you can also use your pregnancy as an opportunity to t..."
+    },
+    {
+      "patterns": [
+        "cannabis use during pregnancy"
+      ],
+      "food": "cannabis",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "pregnant women are strongly advised not to use cannabis or expose themselves to second-hand cannabis smoke. cannabis can interfere with fetal growth, leading to lower birth weight, and may also affect..."
+    },
+    {
+      "patterns": [
+        "cats and pregnancy"
+      ],
+      "food": "cats",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "while having a cat during pregnancy is generally safe, pregnant women should take precautions to avoid exposure to the toxoplasma parasite, which cats can carry. the parasite can be found in cat feces..."
+    },
+    {
+      "patterns": [
+        "travel safety during pregnancy"
+      ],
+      "food": "travel",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "wearing a seat belt during pregnancy is essential for the safety of both the mother and the baby. ensure the lap belt is positioned low across the hips and below the belly, while the shoulder strap sh..."
+    },
+    {
+      "patterns": [
+        "eating well during pregnancy"
+      ],
+      "food": "eating",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "eating well during pregnancy is about making mindful choices that include vegetables, fruits, whole grains, and protein-rich foods, especially plant-based options. this not only supports your health b..."
+    },
+    {
+      "patterns": [
+        "eating well during pregnancy"
+      ],
+      "food": "eating",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "to ensure you meet your nutritional needs during pregnancy, it’s important to eat a variety of foods that provide essential nutrients for both you and your baby. aim to include lots of colorful vegeta..."
+    },
+    {
+      "patterns": [
+        "eating regularly during pregnancy"
+      ],
+      "food": "eating",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "to maintain energy levels and reduce pregnancy discomforts like nausea and heartburn, it’s important to eat regularly. you can opt for three main meals a day with a few snacks in between, or choose fi..."
+    },
+    {
+      "patterns": [
+        "appetite during pregnancy"
+      ],
+      "food": "appetite",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "it’s completely normal for your appetite to fluctuate during pregnancy, as each pregnancy is unique. hormonal changes in the early stages may increase your appetite, even though your nutritional needs..."
+    },
+    {
+      "patterns": [
+        "pregnancy cravings"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "cravings during pregnancy are common and can range from unhealthy foods like chocolate or salty snacks to more nutritious options like fruit or dairy. these cravings are often driven by hormonal chang..."
+    },
+    {
+      "patterns": [
+        "pregnancy aversions"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "food aversions are common, especially during the first trimester of pregnancy, and they can cause you to stop eating certain foods, like meat or poultry. however, you can still maintain a balanced die..."
+    },
+    {
+      "patterns": [
+        "nutritional diet during pregnancy"
+      ],
+      "food": "nutritional",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "a healthy diet during pregnancy includes a variety of vegetables, fruits, whole grain foods, and protein-rich foods. each of these food groups contributes to your overall well-being, provides energy, ..."
+    },
+    {
+      "patterns": [
+        "vegetables and fruits during pregnancy"
+      ],
+      "food": "vegetables",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "vegetables and fruits, especially colorful ones, are an essential and flavorful addition to your meals during pregnancy. it’s recommended to include them in every meal and snack. they can be enjoyed f..."
+    },
+    {
+      "patterns": [
+        "tips for eating vegetables and fruits during pregnancy"
+      ],
+      "food": "tips",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "if you’re not accustomed to eating vegetables and fruits at every meal, start by adding small amounts of your favorites, then explore new varieties and cooking methods. frozen or canned options can be..."
+    },
+    {
+      "patterns": [
+        "whole grain foods during pregnancy"
+      ],
+      "food": "whole",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "whole grain foods are essential during pregnancy as they provide a primary source of energy. these include whole grain bread, pasta, oatmeal, and brown rice, along with less common options like quinoa..."
+    },
+    {
+      "patterns": [
+        "protein foods during pregnancy"
+      ],
+      "food": "protein",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "protein is vital during pregnancy for the development of your baby’s organs and muscles, and it helps maintain your energy levels throughout the day. incorporate protein-rich foods into every meal and..."
+    },
+    {
+      "patterns": [
+        "soy products and pregnancy nutrition"
+      ],
+      "food": "soy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "fortified soy beverages are excellent non-dairy alternatives that provide calcium, vitamin d, and protein levels comparable to milk. for the best health benefits, choose plain or unsweetened versions...."
+    },
+    {
+      "patterns": [
+        "legumes, nuts, and seeds in pregnancy"
+      ],
+      "food": "legumes,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "legumes, nuts, and seeds are flavorful, nutritious, and versatile plant-based protein sources that can add variety to your meals. rich in fiber, these foods support digestion and overall health during..."
+    },
+    {
+      "patterns": [
+        "meat, game, and poultry in pregnancy"
+      ],
+      "food": "meat,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "meat, game, and poultry are excellent sources of protein and iron, both essential for your baby’s development and the formation of blood during pregnancy. however, caution is advised when consuming li..."
+    },
+    {
+      "patterns": [
+        "fish and seafood in pregnancy"
+      ],
+      "food": "fish",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "including fish and seafood in your pregnancy diet offers numerous benefits, such as protein, vitamin d, magnesium, and iron. oily fish like salmon, mackerel, herring, sardines, and lake whitefish are ..."
+    },
+    {
+      "patterns": [
+        "fish and seafood precautions during pregnancy"
+      ],
+      "food": "fish",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "while fish is a healthy addition to your pregnancy diet, it's important to be mindful of certain species that may contain contaminants like mercury. to limit exposure, choose fish and seafood that are..."
+    },
+    {
+      "patterns": [
+        "nutritious snack ideas during pregnancy"
+      ],
+      "food": "nutritious",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "snacking between meals is a great way to ensure you get the nutrients you and your baby need. here are some nutritious snack ideas to try:..."
+    },
+    {
+      "patterns": [
+        "vitamin and mineral supplements"
+      ],
+      "food": "vitamin",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "during pregnancy, the body's need for certain nutrients, such as iron and folic acid, significantly increases. while food is the best source of nutrients, it can be difficult to meet the required inta..."
+    },
+    {
+      "patterns": [
+        "folic acid"
+      ],
+      "food": "folic",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "folic acid is a vital vitamin for all pregnant women, particularly in the early stages of pregnancy. it plays a crucial role in the development of your baby’s brain and helps reduce the risk of neural..."
+    },
+    {
+      "patterns": [
+        "animal-based foods"
+      ],
+      "food": "animal-based",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "animal-based foods such as meat (beef, lamb, pork, veal, game), poultry (chicken, turkey), fish (sardines, salmon, trout, halibut, haddock), seafood (shrimp, oysters, mussels, clams), and other animal..."
+    },
+    {
+      "patterns": [
+        "plant-based foods"
+      ],
+      "food": "plant-based",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "plant-based foods such as legumes (dried beans, lentils, chickpeas), medium or firm tofu, iron-fortified breakfast cereals, certain vegetables (pumpkin, green peas, potatoes, spinach, leafy greens), n..."
+    },
+    {
+      "patterns": [
+        "calcium and vitamin d"
+      ],
+      "food": "calcium",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "calcium is essential for building your baby’s bones and teeth, while vitamin d helps with the effective absorption of calcium. good dietary sources of both calcium and vitamin d include milk, fortifie..."
+    },
+    {
+      "patterns": [
+        "omega-3s"
+      ],
+      "food": "omega-3s",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "omega-3 fatty acids are crucial for the development of your baby’s brain, nervous system, and visual system. fish, especially oily varieties like salmon, mackerel, herring, sardines, and lake whitefis..."
+    },
+    {
+      "patterns": [
+        "fibre"
+      ],
+      "food": "fibre",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "fiber plays a key role in regulating digestion and preventing constipation, which is especially important during pregnancy. to ensure you get enough fiber, include a variety of high-fiber foods in you..."
+    },
+    {
+      "patterns": [
+        "drinks"
+      ],
+      "food": "drinks",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "during pregnancy, your fluid needs increase by about 50%, so it’s important to drink frequently, especially water, to stay hydrated. proper hydration helps prevent constipation, fatigue, and headaches..."
+    },
+    {
+      "patterns": [
+        "herbal teas"
+      ],
+      "food": "herbal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "during pregnancy, certain herbal teas can have negative effects, such as triggering contractions, while others lack sufficient scientific evidence regarding their safety. according to health canada, h..."
+    },
+    {
+      "patterns": [
+        "artificial sweeteners"
+      ],
+      "food": "artificial",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "health canada considers artificial sweeteners, such as aspartame, sucralose, and sorbitol, safe for consumption during pregnancy, including in processed foods or when used for cooking. many \"diet\" foo..."
+    },
+    {
+      "patterns": [
+        "special needs"
+      ],
+      "food": "special",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "women with gestational diabetes should follow a balanced diet that includes vegetables, fruits, whole grains, and protein-rich foods, just like other pregnant women. it is important not to eliminate a..."
+    },
+    {
+      "patterns": [
+        "twin or multiple pregnancies"
+      ],
+      "food": "twin",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "women carrying multiple babies need to consume slightly more food than those carrying a single child. this can be achieved by adding extra snacks or light meals to their usual diet. your healthcare pr..."
+    },
+    {
+      "patterns": [
+        "preventing allergies, pregnancy"
+      ],
+      "food": "preventing",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "excluding foods from your diet during pregnancy does not reduce the risk of food allergies in your newborn. in fact, by eliminating certain foods, you may deprive yourself of essential nutrients neede..."
+    },
+    {
+      "patterns": [
+        "preventing food-borne infections, hygiene, pregnancy"
+      ],
+      "food": "preventing",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "while it’s impossible to eliminate all germs from the environment, including those in food and water, most of the germs found in food are not harmful. your digestive and immune systems work to defend ..."
+    },
+    {
+      "patterns": [
+        "prevention tips for the whole family, food safety, family hygiene"
+      ],
+      "food": "prevention",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "to prevent food-borne infections, it's important for everyone involved in food preparation to follow proper food safety practices. this includes choosing safe foods, storing them at the correct temper..."
+    },
+    {
+      "patterns": [
+        "cleanliness, food safety"
+      ],
+      "food": "cleanliness,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "to ensure food safety, it's important to wash your hands thoroughly with soap before and after handling food. all food preparation tools like plates, utensils, cutting boards, and surfaces should be w..."
+    },
+    {
+      "patterns": [
+        "storage, preservation, food safety"
+      ],
+      "food": "storage,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "to ensure safe food storage, your fridge should be set at 4°c (40°f) or colder, and the freezer should be at -18°c (0°f) or colder. foods that need to be kept cold or hot should not be left at room te..."
+    },
+    {
+      "patterns": [
+        "food handling, hygiene, defrosting"
+      ],
+      "food": "food",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "all fruits and vegetables, including those in unsealed packages, should be washed under running potable water before eating or cooking, even if they are to be peeled. for firm fruits and vegetables, a..."
+    },
+    {
+      "patterns": [
+        "cooking safety, food temperature, serving"
+      ],
+      "food": "cooking",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "to ensure food is cooked safely, use a digital food thermometer to check the internal temperature of the food, following the minimum safe temperatures for each food category. frozen vegetables must be..."
+    },
+    {
+      "patterns": [
+        "pregnancy, infections, toxoplasmosis, listeriosis"
+      ],
+      "food": "pregnancy,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "during pregnancy, a woman's immune system changes, making her more vulnerable to certain infections, such as listeriosis, which can have serious effects on both the mother and the fetus. infections li..."
+    },
+    {
+      "patterns": [
+        "listeriosis, foods, contamination, prevention"
+      ],
+      "food": "listeriosis,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "listeriosis bacteria, listeria monocytogenes, can be found in the environment and is capable of thriving in cold temperatures, such as in household refrigerators or grocery store refrigeration section..."
+    },
+    {
+      "patterns": [
+        "pregnancy, meat, poultry, food safety"
+      ],
+      "food": "pregnancy,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "pregnant women should opt for meat, game, and poultry that have been cooked or reheated to a safe internal temperature to ensure safety. safer choices include properly cooked homemade pâtés, meat spre..."
+    },
+    {
+      "patterns": [
+        "pregnancy, fish, seafood, food safety"
+      ],
+      "food": "pregnancy,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "pregnant women should choose fish and seafood that have been cooked or reheated to a safe internal temperature to ensure safety. safer options include fish and seafood that are properly cooked or rehe..."
+    },
+    {
+      "patterns": [
+        "pregnancy, eggs, egg-based products, food safety"
+      ],
+      "food": "pregnancy,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "pregnant women should consume eggs that are well-cooked, with firm yolks and whites, such as those found in omelets, boiled eggs, or scrambled eggs. pasteurized eggs and egg whites should be used for ..."
+    },
+    {
+      "patterns": [
+        "pregnancy, fruits, vegetables, food safety"
+      ],
+      "food": "pregnancy,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "pregnant women should consume pasteurized fruit juice or unpasteurized juice that has been brought to a boil and then cooled for safety. fresh fruits and vegetables should be thoroughly washed before ..."
+    },
+    {
+      "patterns": [
+        "pregnancy, dairy, milk safety"
+      ],
+      "food": "pregnancy,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "during pregnancy, it is essential to consume only pasteurized milk and dairy products made from pasteurized milk to avoid the risk of foodborne illnesses. unpasteurized (raw) milk and dairy products m..."
+    },
+    {
+      "patterns": [
+        "pregnancy, cheese safety"
+      ],
+      "food": "pregnancy,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "during pregnancy, cheeses that are used in cooked dishes and brought to a safe internal temperature, such as sauces, casseroles, or au gratin, are safe to consume. hard cheeses like parmesan and roman..."
+    },
+    {
+      "patterns": [
+        "physical exam and subsequent appointments"
+      ],
+      "food": "physical",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "during your first prenatal appointment, a physical exam will be performed, which may include a gynecological exam, checking your weight and blood pressure, and listening to the baby's heartbeat. a pap..."
+    },
+    {
+      "patterns": [
+        "dental care, pregnancy"
+      ],
+      "food": "dental",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "you can visit the dentist during pregnancy, but it's important to inform them that you are expecting. generally, dental care is safe during pregnancy, though your dentist may recommend postponing non-..."
+    },
+    {
+      "patterns": [
+        "vaccines, pertussis, pregnancy"
+      ],
+      "food": "vaccines,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "the pertussis (whooping cough) vaccine is recommended for pregnant women to protect both the mother and the baby, as pertussis can be serious for young babies. the vaccine is usually given between 26 ..."
+    },
+    {
+      "patterns": [
+        "nausea and vomiting in pregnancy"
+      ],
+      "food": "nausea",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "nausea and vomiting are common in pregnancy, typically appearing between 3 and 8 weeks and often peaking around 8 weeks. they are caused by hormonal changes, affecting about 75% of pregnant women with..."
+    },
+    {
+      "patterns": [
+        "heartburn and acid reflux during pregnancy"
+      ],
+      "food": "heartburn",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "heartburn and acid reflux commonly begin at the start of pregnancy and may worsen as the pregnancy progresses. hormonal changes slow digestion, causing stomach fluids to move into the esophagus. to re..."
+    },
+    {
+      "patterns": [
+        "constipation during pregnancy"
+      ],
+      "food": "constipation",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "constipation is common during the 2nd and 3rd trimesters of pregnancy, affecting up to 40% of pregnant women. hormonal changes, iron supplements, and the expanding uterus putting pressure on the intes..."
+    },
+    {
+      "patterns": [
+        "vaginal bleeding in early pregnancy"
+      ],
+      "food": "vaginal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "vaginal bleeding in the early stages of pregnancy is common and often occurs due to changes such as embryo implantation. light bleeding in these cases is usually harmless and does not affect the pregn..."
+    },
+    {
+      "patterns": [
+        "fever during pregnancy"
+      ],
+      "food": "fever",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "a fever during pregnancy indicates an increase in body temperature, usually above 38°c. it could signal an infection that may be harmful to your pregnancy or require treatment. if you have a fever, it..."
+    },
+    {
+      "patterns": [
+        "rh negative blood, miscarriage"
+      ],
+      "food": "rh",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "miscarriage is a common occurrence, with about one in six pregnancies ending this way, especially in the first 12 weeks. most miscarriages are caused by major genetic abnormalities, where the embryo d..."
+    },
+    {
+      "patterns": [
+        "high blood pressure during pregnancy"
+      ],
+      "food": "high",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "hypertension during pregnancy occurs when a woman's blood pressure is higher than normal. to manage it, health professionals typically recommend blood work, a urine sample, and treatment to lower the ..."
+    },
+    {
+      "patterns": [
+        "domestic violence during pregnancy"
+      ],
+      "food": "domestic",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "domestic violence during pregnancy can manifest in various forms, such as constant criticism, controlling behavior, forced sex, physical harm, threats, and financial control. one in ten women report e..."
+    },
+    {
+      "patterns": [
+        "decision to breastfeed"
+      ],
+      "food": "decision",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "health professionals globally, including the canadian paediatric society, dieticians of canada, and health canada, recommend exclusive breastfeeding for the first six months, continuing until the age ..."
+    },
+    {
+      "patterns": [
+        "a learned skill in breastfeeding"
+      ],
+      "food": "a",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "breastfeeding is a skill that requires practice, and it takes time for both the mother and the baby to get comfortable. initially, you’ll learn the theory, but putting it into practice may bring unexp..."
+    },
+    {
+      "patterns": [
+        "ways to make breastfeeding easier"
+      ],
+      "food": "ways",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "to make breastfeeding easier, it is beneficial to practice skin-to-skin contact with your newborn during the first hours after birth. this contact helps regulate the baby’s body temperature, calms the..."
+    },
+    {
+      "patterns": [
+        "the importance of a support network"
+      ],
+      "food": "the",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "pregnancy is an ideal time for open discussions about breastfeeding with your partner, family, and friends, and to explore breastfeeding resources and community support. partners play an essential rol..."
+    },
+    {
+      "patterns": [
+        "vaginal birth after caesarean (vbac)"
+      ],
+      "food": "vaginal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "yes, many women who have had a c-section are able to give birth vaginally in subsequent pregnancies, with around three in four successfully having a vaginal birth after caesarean (vbac). the benefits ..."
+    },
+    {
+      "patterns": [
+        "decision to have a vbac"
+      ],
+      "food": "decision",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "the decision to have a vbac is made with the guidance of your doctor or midwife, who will assess factors that can influence your chances of having a successful vaginal birth. it is important to commun..."
+    },
+    {
+      "patterns": [
+        "feeding your baby"
+      ],
+      "food": "feeding",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "when planning to feed your baby, decide if you want to breastfeed and communicate this decision to both your family and the staff at your hospital or birthing centre. ensure that your hospital has kno..."
+    },
+    {
+      "patterns": [
+        "supportive birthing environment"
+      ],
+      "food": "supportive",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "creating a supportive environment during childbirth is vital as it helps women feel calm, safe, and confident, promoting the secretion of hormones essential for labor. this can be achieved by dimming ..."
+    },
+    {
+      "patterns": [
+        "compresses and relaxation methods"
+      ],
+      "food": "compresses",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "compresses, whether hot or cold, can reduce pain by soothing painful areas, while relaxation methods like breathing techniques, visualization, self-hypnosis, or yoga practiced during pregnancy prepare..."
+    },
+    {
+      "patterns": [
+        "childbirth pain coping strategies"
+      ],
+      "food": "childbirth",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "effective strategies for coping with childbirth pain include staying warm, trusting your instincts, and visualizing the birthing process. moving around, changing positions, and using showers or baths ..."
+    },
+    {
+      "patterns": [
+        "latent phase of labor"
+      ],
+      "food": "latent",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "the latent phase of labor involves contractions that are usually not very strong and may feel irregular and short. during this phase, it can be hard to determine whether it's the start of labor or fal..."
+    },
+    {
+      "patterns": [
+        "active labor and descent"
+      ],
+      "food": "active",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "during active labor, contractions become more painful, closer together, and longer, signaling that the cervix has thinned and dilated to about 3 to 5 centimeters. the contractions gradually increase i..."
+    },
+    {
+      "patterns": [
+        "pushing stage"
+      ],
+      "food": "pushing",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "once your cervix is fully dilated to 10 cm, the sensations change, and you’ll likely feel the urge to push. the contractions become forceful, focusing all your energy on pushing your baby out. if you ..."
+    },
+    {
+      "patterns": [
+        "pushing stage"
+      ],
+      "food": "pushing",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "once your cervix is fully dilated to 10 cm, the sensations change, and you’ll likely feel the urge to push. the contractions become forceful, focusing all your energy on pushing your baby out. if you ..."
+    },
+    {
+      "patterns": [
+        "first moments with baby"
+      ],
+      "food": "first",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "immediately after birth, your baby will make his first sounds and be placed on your chest. the care team will ensure he is healthy, drying him off and clearing any secretions from his nose and mouth i..."
+    },
+    {
+      "patterns": [
+        "post-birth bonding"
+      ],
+      "food": "post-birth",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "if immediate skin-to-skin contact isn't possible due to medical conditions, the father or another significant person can hold the baby. don’t worry if skin-to-skin contact isn’t made right away—there ..."
+    },
+    {
+      "patterns": [
+        "fetal monitoring"
+      ],
+      "food": "fetal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "a fetal monitor is used if the baby needs to be watched more closely, with monitoring either intermittent or continuous. two sensors are strapped to the abdomen—one tracks the baby's heartbeat, and th..."
+    },
+    {
+      "patterns": [
+        "nitrous oxide for pain relief"
+      ],
+      "food": "nitrous",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "nitrous oxide, commonly known as \"laughing gas,\" is administered through a breathing mask to provide partial pain relief during labor. it is generally well tolerated but can cause side effects like na..."
+    },
+    {
+      "patterns": [
+        "episiotomy in childbirth"
+      ],
+      "food": "episiotomy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "an episiotomy is an incision made in the perineum just before delivery to help the baby exit more quickly. it is done under local anesthesia, and the incision is sutured after the birth. however, epis..."
+    },
+    {
+      "patterns": [
+        "recovering from a caesarean"
+      ],
+      "food": "recovering",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "after a caesarean, it is important to gradually start walking, drinking, and eating to aid recovery. moving around helps prevent complications. pain from the incision and numbness in the surrounding a..."
+    },
+    {
+      "patterns": [
+        "hospital and birthing centre stay"
+      ],
+      "food": "hospital",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "after childbirth, your hospital stay typically lasts 24 to 36 hours after a vaginal delivery or 36 to 48 hours after a caesarean section, while stays at birthing centres are usually about 24 hours. du..."
+    },
+    {
+      "patterns": [
+        "neonatal screening, early detection"
+      ],
+      "food": "neonatal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "neonatal screening aims to detect rare diseases that are not apparent at birth but can pose serious health risks. early detection allows for treatment before symptoms appear, preventing severe complic..."
+    },
+    {
+      "patterns": [
+        "unexpected birth complications, premature baby"
+      ],
+      "food": "unexpected",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "when things don’t go as planned during childbirth, parents may have to face unexpected challenges such as health problems, birth defects, or premature birth. in these cases, the baby may require hospi..."
+    },
+    {
+      "patterns": [
+        "premature baby care, neonatal intensive care"
+      ],
+      "food": "premature",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "a premature baby born before 34 weeks is typically transferred to a neonatal intensive care unit (nicu), where they may receive several forms of care. this includes being placed in an incubator to mai..."
+    },
+    {
+      "patterns": [
+        "care for late preterm babies, feeding support, phototherapy"
+      ],
+      "food": "care",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "a baby born between 34 and 37 weeks may require extra care, although less intensive than that for babies born earlier. they may receive help with feeding, phototherapy for jaundice, and in rare cases,..."
+    },
+    {
+      "patterns": [
+        "coping with baby’s hospitalization, support, asking questions, mental health"
+      ],
+      "food": "coping",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "when a baby is hospitalized, parents may feel guilty or helpless, but there are ways to cope. asking questions about the baby's health and treatment is crucial, and parents should feel empowered to ex..."
+    },
+    {
+      "patterns": [
+        "grief, baby loss, mourning process, emotional healing"
+      ],
+      "food": "grief,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "grieving the loss of a baby is an intensely personal and emotional journey. at the hospital, some parents may find comfort in holding their baby, dressing her, or taking photos, as these actions can h..."
+    },
+    {
+      "patterns": [
+        "postpartum recovery"
+      ],
+      "food": "postpartum",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "after childbirth, it’s normal for your body to take time to recover, often taking several weeks to regain energy. if you experience signs like heavy bleeding, fever, severe abdominal pain, difficulty ..."
+    },
+    {
+      "patterns": [
+        "lochia and postpartum bleeding"
+      ],
+      "food": "lochia",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "lochia refers to the blood loss after childbirth, which can be heavier than menstruation during the first couple of days and then gradually decreases. if the bleeding increases rather than decreases, ..."
+    },
+    {
+      "patterns": [
+        "postpartum stitches care"
+      ],
+      "food": "postpartum",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "after childbirth, caring for stitches is essential for healing. if you have stitches in your perineum, don't worry; they won't tear during bowel movements. after showering or bathing, gently dry the s..."
+    },
+    {
+      "patterns": [
+        "postpartum bowel movements"
+      ],
+      "food": "postpartum",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "it’s normal not to have a bowel movement for the first two to three days after vaginal delivery or three to five days after a caesarean. if you haven’t had one after this period, you may be constipate..."
+    },
+    {
+      "patterns": [
+        "postpartum depression"
+      ],
+      "food": "postpartum",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "up to 1 in 5 women experience depression after childbirth. the signs of postpartum depression may include sadness, loss of interest in daily activities, changes in appetite, fatigue, anxiety, irritabi..."
+    },
+    {
+      "patterns": [
+        "postpartum birth control"
+      ],
+      "food": "postpartum",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "for breastfeeding to work as a birth control method, the following conditions must be met- your baby must be less than six months old, you should breastfeed exclusively without introducing formula, fo..."
+    },
+    {
+      "patterns": [
+        "newborn eyes"
+      ],
+      "food": "newborn",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "newborns with lighter skin typically have blue-grey or slate blue eyes, while darker-skinned babies tend to have dark eyes at birth. the eyes generally reach their permanent color around 3 months, tho..."
+    },
+    {
+      "patterns": [
+        "baby head development"
+      ],
+      "food": "baby",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "a newborn's neck is delicate but should allow easy movement; if stiffness occurs, seek advice. pressure during delivery may temporarily deform the baby's head, but it will return to a rounded shape in..."
+    },
+    {
+      "patterns": [
+        "baby sneezing"
+      ],
+      "food": "baby",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "it's normal for newborns to sneeze frequently, often up to 12 times a day. this is because the hair inside their nose hasn't fully developed, and sneezing helps them clear secretions that may interfer..."
+    },
+    {
+      "patterns": [
+        "baby urine"
+      ],
+      "food": "baby",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "a baby who is drinking enough milk will urinate regularly, with pale yellow urine and no detectable smell. by day 5, they should wet at least 6 diapers a day. orange spots (urate crystals) in the diap..."
+    },
+    {
+      "patterns": [
+        "baby stools"
+      ],
+      "food": "baby",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "in the first 2 to 3 days, your baby will pass meconium, which is dark and sticky. after that, stools will become yellowish, greenish, or brownish, and should be soft or liquid if your baby is drinking..."
+    },
+    {
+      "patterns": [
+        "baby crying"
+      ],
+      "food": "baby",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "crying is a normal part of a baby's development and is their way of expressing needs. babies may cry for reasons such as hunger, tiredness, needing a burp, wanting affection, or having a dirty diaper...."
+    },
+    {
+      "patterns": [
+        "breath-holding spells"
+      ],
+      "food": "breath-holding",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "a breath-holding spell is when a baby cries until they stop breathing for several seconds and briefly lose consciousness, often turning blue or pale. this typically occurs around 6 months of age and i..."
+    },
+    {
+      "patterns": [
+        "choosing a pacifier, safety"
+      ],
+      "food": "choosing",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "when choosing a pacifier for your baby, ensure it is appropriate for her age. opt for either silicone or latex models. if your baby starts using the pacifier for chewing, it's better to offer a teethi..."
+    },
+    {
+      "patterns": [
+        "baby touch, communication, massage"
+      ],
+      "food": "baby",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "touch is a vital form of communication for newborns, providing comfort and reassurance, and helping them feel loved. holding your baby close, rocking, and caressing her can calm her and foster a sense..."
+    },
+    {
+      "patterns": [
+        "baby massage, technique, soothing"
+      ],
+      "food": "baby",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "to give your baby a soothing massage, first choose a time when she is awake and receptive, but not too close to feeding. ensure the room is warm and comfortable, and sit on the floor for ease of acces..."
+    },
+    {
+      "patterns": [
+        "sudden infant death syndrome (sids), infant sleep safety"
+      ],
+      "food": "sudden",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "the main risk factors for sudden infant death syndrome (sids) include exposure to maternal tobacco use or secondhand smoke, sleeping on the stomach, and blankets or bedding that could cover a baby’s f..."
+    },
+    {
+      "patterns": [
+        "flat head, positional plagiocephaly, infant sleep"
+      ],
+      "food": "flat",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "flat head syndrome, or positional plagiocephaly, can occur if a baby remains in the same position, such as in a crib or car seat, for long periods. to prevent this, it’s important to vary the baby's p..."
+    },
+    {
+      "patterns": [
+        "baby sleep, sleep training, night waking, bedtime routine"
+      ],
+      "food": "baby",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "if your baby wakes up in the middle of the night and needs help going back to sleep, she will likely need the same comfort she requires to fall asleep initially, such as breastfeeding, bottle-feeding,..."
+    },
+    {
+      "patterns": [
+        "vitamins and minerals"
+      ],
+      "food": "vitamins",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "during pregnancy you need folic acid, iron, calcium, vitamin d, choline, omega-3 fatty acids, b vitamins, and vitamin c. calcium (1,300 milligrams for ages 14 to 18; 1,000 milligrams for ages 19 to 50..."
+    },
+    {
+      "patterns": [
+        "balanced diet"
+      ],
+      "food": "balanced",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "having a well-balanced diet is crucial for everyone but it is more so for pregnant women. eating a nutritious diet becomes a priority for women when they find out that they are expecting. as maternal ..."
+    },
+    {
+      "patterns": [
+        "balanced diet - 1st trimester"
+      ],
+      "food": "balanced",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "1st trimester (4-13 weeks) - the first trimester ideally must contain food rich in folate. folic acid is vital in the neural development of the foetus as well as in preventing any neurological birth d..."
+    },
+    {
+      "patterns": [
+        "balanced diet - 2nd trimester"
+      ],
+      "food": "balanced",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "2nd trimester (14-27 weeks) - the majority of women find the first trimester difficult due to nausea and morning sickness. due to this, it may get difficult to eat well. however, these symptoms start ..."
+    },
+    {
+      "patterns": [
+        "balanced diet - 3rd trimester"
+      ],
+      "food": "balanced",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "3rd trimester: (28-40 weeks) - in addition to all the nutrients mentioned above, vitamin k, vitamin c, vitamin b1 (thiamine), and fibre are important additions to your diet from 28 weeks of your pregn..."
+    },
+    {
+      "patterns": [
+        "pregnancy meal plan:"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "we’ve created a suggested monthly guide of important foods to help you plan breakfasts, lunches, and dinners while pregnant. in general, you’ll need a variety of nutrients, lots of protein, and plenty..."
+    },
+    {
+      "patterns": [
+        "pregnancy meal plan: month 1"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month-1 -- during its first month, your baby is as small as a grain of rice! even so, you have a larger need for certain nutrients, and a balanced diet is important for getting them. your body is chan..."
+    },
+    {
+      "patterns": [
+        "pregnancy meal plan: month 2"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 2 -- it’s month 2, and your baby is still very small. they’re about an inch long, with tiny bud-like arms and legs. their digestive tract, eyes, ears, nose, tongue, and skin are developing. due ..."
+    },
+    {
+      "patterns": [
+        "pregnancy meal plan: month 3"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 3 -- your baby has grown to about 3 inches long and weighs about the same as a pea pod. they also have their own, unique fingerprints! you’re probably feeling a bit better, and any nausea should..."
+    },
+    {
+      "patterns": [
+        "pregnancy meal plan: month 4"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 4 -- welcome to your second trimester! by month 4, your baby is already 5.5 inches long and weighs about as much as a deck of cards. their soft skeleton is now hardening into bone, and you might..."
+    },
+    {
+      "patterns": [
+        "pregnancy meal plan: month 5"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 5 -- at month 5, you may begin to feel some kicks as your baby exercises growing muscles. your energy level should also be increasing.\nmilk, cheese, yogurt\nthere are many ways to get calcium-ric..."
+    },
+    {
+      "patterns": [
+        "pregnancy meal plan: month 6"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 6 -- by month 6, your little one’s lungs have been growing like crazy, but they’re not yet ready to function in the outside world. around this time, your baby will begin to respond to familiar s..."
+    },
+    {
+      "patterns": [
+        "pregnancy meal plan: month 7"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 7 -- you’re now in the home stretch—the third trimester! your baby is more than 10 inches long and is starting to look more like the baby you’ll soon meet. they can open their eyes just a little..."
+    },
+    {
+      "patterns": [
+        "pregnancy meal plan: month 8"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 8 -- in month 8, it’s more important than ever to make sure you’re eating a healthy diet. you’re providing essential nutrients to your baby and boosting strength and energy for the upcoming birt..."
+    },
+    {
+      "patterns": [
+        "pregnancy meal plan: month 9"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 9 -- your baby is almost ready to make an appearance! their lungs will still be developing right up until birth, preparing that first breath of air. this is a good time to relax, and focus on yo..."
+    },
+    {
+      "patterns": [
+        "1st trimester scenario week 4"
+      ],
+      "food": "1st",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 4 -- baby: now that your egg is fertilized, it burrows into the lining of your uterus. this is called implantation. it may happen up to 4 days after fertilization.\nmom-to-be: you're probably expe..."
+    },
+    {
+      "patterns": [
+        "1st trimester scenario week 5"
+      ],
+      "food": "1st",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 5 -- baby: your baby is still tiny, but its heart, brain, spinal cord, muscle, and bones are beginning to develop. the placenta, which nourishes your baby, and the amniotic sac, which provides a ..."
+    },
+    {
+      "patterns": [
+        "1st trimester scenario week 6"
+      ],
+      "food": "1st",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 6 -- baby: your baby is shaped like a tadpole, and it's about the size of a bb pellet. the eyes and limb buds are forming. the neural tube forms; it develops into the brain, spinal cord, and back..."
+    },
+    {
+      "patterns": [
+        "1st trimester scenario week 7"
+      ],
+      "food": "1st",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 7 -- baby: your baby is growing. they’re about the size of a pomegranate seed: 0.3 in. limb buds appear that will grow into hands and feet. many parts continue to develop: heart, lungs, intestine..."
+    },
+    {
+      "patterns": [
+        "1st trimester scenario week 8"
+      ],
+      "food": "1st",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 8 -- baby: your baby is now about in its sixth week of development. your little bean is about as big as a coffee bean: 0.5 in. it's a big week for growth. eyelid folds and ears are forming. your ..."
+    },
+    {
+      "patterns": [
+        "1st trimester scenario week 9"
+      ],
+      "food": "1st",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 9 -- baby: your baby is about the size of a peanut: 0.70 inch. the head is more erect, and the neck is more developed. your baby's skeleton is forming, but the bones are still soft. little eyelid..."
+    },
+    {
+      "patterns": [
+        "1st trimester scenario week 11"
+      ],
+      "food": "1st",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 11 -- baby: it's another big growth week. your baby is the size of a strawberry: 2 inches. when your doctor uses a doppler stethoscope now, they can hear the rapid \"swooshing\" noises of the heart..."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 13"
+      ],
+      "food": "2nd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 13 -- baby: your baby is growing quickly! eyes are moving into position, the ankles and wrists have formed, and though the head is still disproportionately big, the rest of the body is starting t..."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 14"
+      ],
+      "food": "2nd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 14 -- baby: your baby's ears are shifting from the neck to the sides of the head, and the neck is getting longer and the chin more prominent. facial features and unique fingerprints are all there..."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 16"
+      ],
+      "food": "2nd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 16 -- baby: you may be able to hear the baby's heartbeat in the doctor's office. fine hair, lanugo, may be growing on the head. arms and legs are moving, and the nervous system is working. your b..."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 17"
+      ],
+      "food": "2nd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 17 -- baby: your baby now has doubled in weight in the last two weeks. fat begins to form, helping your baby's heat production and metabolism. the lungs are beginning to exhale amniotic fluid, an..."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 21"
+      ],
+      "food": "2nd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 21 -- baby: your baby is steadily gaining fat to keep warm. growth rate is slowing down, but its organs are still maturing. your baby's oil glands are making a waxy film, called the vernix caseos..."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 22"
+      ],
+      "food": "2nd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 22 -- baby: your baby's muscles are getting stronger every week now, and the eyelids and eyebrows are developed. hair is also visible. your baby moves a lot and responds to sound, rhythm, and mel..."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 23"
+      ],
+      "food": "2nd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 23 -- baby: your baby's skin is still wrinkled because your baby still has more weight to gain. fine hair, called lanugo, on the body sometimes turns darker. fingers and toes have fully formed --..."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 24"
+      ],
+      "food": "2nd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 24 -- baby: this is the approximate age your baby can first survive outside the womb. your baby is starting to make white blood cells, which will help it fight off disease and infection, and may ..."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 25-30"
+      ],
+      "food": "2nd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 25 -- baby: your baby's skin now becomes opaque instead of transparent. the baby's body is still covered with folds, as it needs to grow into its skin. heartbeat can be heard through a stethoscop..."
+    },
+    {
+      "patterns": [
+        "3rd trimester scenario week 31"
+      ],
+      "food": "3rd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 31 -- baby: your baby can hear distinct sounds, including familiar voices and music. all major organ development is done, although the lungs are still immature. at this stage, your baby starts ga..."
+    },
+    {
+      "patterns": [
+        "3rd trimester scenario week 32"
+      ],
+      "food": "3rd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 32 -- baby: your baby measures about 18.9 inches long from head to toe and weighs almost 4 pounds. at this stage, they grow faster than ever. baby fills almost all the space in your uterus now bu..."
+    },
+    {
+      "patterns": [
+        "3rd trimester scenario week 34"
+      ],
+      "food": "3rd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 34 -- baby: your baby measures about 19.8 inches from head to toe and weighs about 5 pounds. they grow more baby fat, becoming plumper. the baby is probably settling into the head-down position, ..."
+    },
+    {
+      "patterns": [
+        "3rd trimester scenario week 35"
+      ],
+      "food": "3rd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 35 -- baby: your baby's lungs are almost fully developed. it's still building fat deposits beneath its skin to keep warm after it leaves your womb. your child weighs about as much as a 5-pound ba..."
+    },
+    {
+      "patterns": [
+        "3rd trimester scenario week 36"
+      ],
+      "food": "3rd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 36 -- baby: your baby measures about 20.7 inches from head to toe and weighs about 6 pounds. the baby may drop lower in your abdomen, usually assuming the head-down position to prepare for birth...."
+    },
+    {
+      "patterns": [
+        "3rd trimester scenario week 37"
+      ],
+      "food": "3rd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 37 -- baby: your baby is about 21 inches from head to toe and weighs almost 6.5 pounds. the baby is getting rounder every day, and skin is getting pinker and losing its wrinkly appearance. your b..."
+    },
+    {
+      "patterns": [
+        "3rd trimester scenario week 39"
+      ],
+      "food": "3rd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 39 -- baby: your baby's arm and leg muscles are strong, and toenails and fingernails are in place. lungs reach full maturity -- ready to breathe and cry. the baby's head has dropped into the moth..."
+    },
+    {
+      "patterns": [
+        "3rd trimester scenario week 40"
+      ],
+      "food": "3rd",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "week 40 -- baby: boys often tend to weigh a little more than girls. more lanugo falls out, but some may remain at birth on the baby's shoulders, folds of skin, and backs of ears. your baby is ready to..."
+    },
+    {
+      "patterns": [
+        "labor & delivery signs of labor"
+      ],
+      "food": "labor",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "signs of labor -- no one can predict with certainty when labor will begin -- the due date your doctor gives you is merely a point of reference. it is normal for labor to start as early as three weeks ..."
+    },
+    {
+      "patterns": [
+        "labor & delivery what to except after delivery"
+      ],
+      "food": "labor",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "what to expect after delivery -- just as your body went through many changes before birth, it will go through transitions as you recover from childbirth.\nphysically you may experience the following:\np..."
+    },
+    {
+      "patterns": [
+        "diabetes and pregnancy"
+      ],
+      "food": "diabetes",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "diabetes is a condition in which the body does not make enough insulin or the body is unable to use the insulin that is made. insulin is the hormone that allows glucose to enter the cells of the body ..."
+    },
+    {
+      "patterns": [
+        "gestational diabetes - diagnosis"
+      ],
+      "food": "gestational",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "diagnosis -- a glucose screening test is usually done between 24 and 28 weeks of pregnancy. to complete this test, you will be asked to drink a special glucose beverage. then, your doctor will measure..."
+    },
+    {
+      "patterns": [
+        "gestational diabetes - fetus complications"
+      ],
+      "food": "gestational",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "possible fetus complications - unlike other types of diabetes, gestational diabetes generally does not cause birth defects. birth defects usually originate sometime during the first trimester of pregn..."
+    },
+    {
+      "patterns": [
+        "early symptoms of pregnancy"
+      ],
+      "food": "early",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "the signs of early pregnancy can include: missed period, nausea and vomiting (often called ‘morning’ sickness, but it can occur at any time),breast tenderness and enlargement,fatigue,passing urine mor..."
+    },
+    {
+      "patterns": [
+        "early symptoms of pregnancy - frequent urination"
+      ],
+      "food": "early",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "frequent urination - pregnancy causes an increase in levels of body fluids and greater kidney efficiency. the swelling uterus also presses against the bladder. as a result, most women start experienci..."
+    },
+    {
+      "patterns": [
+        "early symptoms of pregnancy- food cravings"
+      ],
+      "food": "early",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "food cravings - cravings for certain foods are very common in pregnancy, especially for foods that provide energy and calcium, such as milk and other dairy products. you may also notice a sudden dista..."
+    },
+    {
+      "patterns": [
+        "other symptoms of pregnancy -"
+      ],
+      "food": "other",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "backache, breathlessness, constipation,haemorrhoids (piles),headaches,heartburn and indigestion,itchy skin, leg cramps,mood changes (such as unexplained crying),tingling and numbness in your hands,vag..."
+    },
+    {
+      "patterns": [
+        "other symptoms of pregnancy - breathlessness"
+      ],
+      "food": "other",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "breathlessness- at the onset of pregnancy the hormone progesterone increases your lung capacity. this enables you to carry more oxygen to your baby and get rid of waste products such as the carbon dio..."
+    },
+    {
+      "patterns": [
+        "other symptoms of pregnancy - constipation"
+      ],
+      "food": "other",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "constipation - constipation refers to infrequent, hard bowel movements that are difficult to pass. constipation is a common problem in pregnancy that may be caused by pregnancy hormones slowing your g..."
+    },
+    {
+      "patterns": [
+        "other symptoms of pregnancy - depression"
+      ],
+      "food": "other",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "depression - some newly pregnant women experience mood changes such as irritability. other pregnant women experience feelings of elation. it is thought that the pregnancy hormones influence chemicals ..."
+    },
+    {
+      "patterns": [
+        "other symptoms of pregnancy - carpal tunnel syndrome"
+      ],
+      "food": "other",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "carpal tunnel syndrome - carpal tunnel syndrome or tingling and numbness in your hands affects up to 60 per cent of women during pregnancy. it is caused by compression of the median nerve due to an in..."
+    },
+    {
+      "patterns": [
+        "other symptoms of pregnancy - vaginal discharge"
+      ],
+      "food": "other",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "vaginal discharge - an increase in vaginal discharge is a common change during pregnancy. if it is associated with itchiness, pain, a bad odour or pain on passing urine then it may be due to an infect..."
+    },
+    {
+      "patterns": [
+        "other symptoms of pregnancy - vaginitis"
+      ],
+      "food": "other",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "vaginitis - vaginitis is inflammation of the vagina, and is a distressing complaint for many women. it is more frequent during pregnancy. some causes of vaginitis include vaginal thrush, bacterial vag..."
+    },
+    {
+      "patterns": [
+        "first trimester pregnancy symptoms : nausea and vomiting"
+      ],
+      "food": "first",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "what to do? - try eating small, frequent bland meals to help manage nausea and vomiting. other remedies that may work include eating ginger, drinking chamomile tea or wearing an anti-nausea wristband...."
+    },
+    {
+      "patterns": [
+        "first trimester pregnancy symptoms : fatigue"
+      ],
+      "food": "first",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "what to do? - take naps if possible and make adequate sleep a top priority. try to get eight hours of sleep each night. while it may become more challenging later in your pregnancy, most women have li..."
+    },
+    {
+      "patterns": [
+        "first trimester pregnancy symptoms : other common symptoms"
+      ],
+      "food": "first",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "other common first trimester pregnancy symptoms: \ntender, swollen breasts\nincreased urination\nfood cravings and aversions\nmood swings..."
+    },
+    {
+      "patterns": [
+        "second trimester pregnancy symptoms : constipation"
+      ],
+      "food": "second",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "what to do? - hydration and fiber are essential to managing constipation: maximize your hydration by drinking at least 2 liters of water each day. consider adding herbs or fruit or drinking sparkling ..."
+    },
+    {
+      "patterns": [
+        "third trimester pregnancy symptoms : heartburn"
+      ],
+      "food": "third",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "when to call? - contact your doctor or midwife immediately if you have any of the following symptoms in addition to persistent heartburn: nausea and vomiting a headache that doesn’t go away with tylen..."
+    },
+    {
+      "patterns": [
+        "third trimester pregnancy symptoms : braxton hicks contractions"
+      ],
+      "food": "third",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "what to do? - remember to drink 2 liters of water each day. your uterus is more likely to contract when you are dehydrated...."
+    },
+    {
+      "patterns": [
+        "third trimester pregnancy symptoms : other common symptoms"
+      ],
+      "food": "third",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "other common symptoms:\nbackaches\nshortness of breath\nfrequent urination\nspider veins, varicose veins and hemorrhoids..."
+    },
+    {
+      "patterns": [
+        "fetal development stages - germinal stage"
+      ],
+      "food": "fetal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "germinal stage - the germinal stage is the shortest stage of fetal development. it begins at conception when a sperm and egg join in your fallopian tube. the sperm fertilizes the egg and creates a zyg..."
+    },
+    {
+      "patterns": [
+        "fetal development stages (1st trimester)"
+      ],
+      "food": "fetal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "the first trimester will span from conception to 12 weeks. this is generally the first three months of pregnancy. during this trimester, the fertilized egg will change from a small grouping of cells t..."
+    },
+    {
+      "patterns": [
+        "fetal development stages (1st trimester) month 1 (weeks 1 - 4) :"
+      ],
+      "food": "fetal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 1 (weeks 1 - 4) :\nalthough it’s strange, the first two weeks of pregnancy are a “getting ready” period. your body slowly releases more hormones and your uterus prepares for a potential pregnancy..."
+    },
+    {
+      "patterns": [
+        "fetal development stages (1st trimester) month 3 (weeks 9 - 12) :"
+      ],
+      "food": "fetal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 3 (weeks 9 - 12) :\nthe third month of pregnancy is when an embryo becomes a fetus. it’s a period of rapid growth and development. the fetus develops distinct facial features, limbs, organs, bone..."
+    },
+    {
+      "patterns": [
+        "fetal development stages (2nd trimester) month 4 (weeks 13 - 16) :"
+      ],
+      "food": "fetal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 4 (weeks 13 - 16) :\nmany people begin showing signs of being pregnant at this point in pregnancy, especially if you’ve been pregnant before. your pregnancy care provider can hear the fetal heart..."
+    },
+    {
+      "patterns": [
+        "fetal development stages (2nd trimester) month 6 (weeks 21 - 24) :"
+      ],
+      "food": "fetal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 6 (weeks 21 - 24) :\nif you could look inside your uterus right now, you’d see that the fetus’s skin is reddish in color, wrinkled and veins are visible through translucent skin. in the sixth mon..."
+    },
+    {
+      "patterns": [
+        "fetal development stages (2nd trimester) month 7 (weeks 25 - 28) :"
+      ],
+      "food": "fetal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 7 (weeks 25 - 28) :\nthe fetus continues to mature and develop reserves of body fat. the fetus changes position frequently and responds to stimuli, including sound, pain and light. the amniotic f..."
+    },
+    {
+      "patterns": [
+        "fetal development stages (3rd trimester) month 8 (weeks 29 - 32) :"
+      ],
+      "food": "fetal",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "month 8 (weeks 29 - 32) :\nthe fetus continues to mature and develop reserves of body fat. the brain develops most rapidly during this time. the fetus can see and hear most stimuli. most internal syste..."
+    },
+    {
+      "patterns": [
+        "special pregnancy terms"
+      ],
+      "food": "special",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "once you get close to the end of your pregnancy, healthcare providers may use several terms to describe when you go into labor. these terms are labels that divide up the last few weeks of pregnancy.\nt..."
+    },
+    {
+      "patterns": [
+        "pregnancy risks infections"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "infections during pregnancy can pose a threat to your baby. even a simple urinary tract infection, which is common during pregnancy, should be treated right away. an infection that goes untreated can ..."
+    },
+    {
+      "patterns": [
+        "pregnancy risks food poisioning"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "if you are pregnant, you should avoid eating undercooked or raw foods because of the risk of food poisoning. food poisoning can dehydrate a mother and deprive the fetus of nourishment. in addition, fo..."
+    },
+    {
+      "patterns": [
+        "pregnancy risks sexually transmitted diseases (std)"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "sexually transmitted disease -\nchlamydia:\nchlamydia may be associated with premature labor and rupture of the membranes.\nhepatitis:\npatients with hepatitis experience inflammation of the liver, result..."
+    },
+    {
+      "patterns": [
+        "pregnancy risks hbv"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "signs and symptoms of hbv include jaundice (yellowing of skin, eyes and mucous membranes), fatigue, stomach pain, loss of appetite, intermittent nausea and vomiting.\nalthough hbv resolves in most peop..."
+    },
+    {
+      "patterns": [
+        "health problems during pregnancy"
+      ],
+      "food": "health",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "regular prenatal visits help the health care provider identify potential health problems early and take steps to manage them, to protect the health of the mother and the developing fetus. being aware ..."
+    },
+    {
+      "patterns": [
+        "health problems during pregnancy anemia"
+      ],
+      "food": "health",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "anemia occurs when your red blood cell count (hemoglobin or hematocrit) is low. iron deficiency anemia is the most common type of anemia. iron is part of the hemoglobin that allows blood to carry oxyg..."
+    },
+    {
+      "patterns": [
+        "health problems during pregnancy postpartum depression"
+      ],
+      "food": "health",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "many people are familiar with the phrase \"postpartum depression,\" meaning depression that occurs after the birth of a baby. but we now know that it's not just during the postpartum period, and it's no..."
+    },
+    {
+      "patterns": [
+        "health problems during pregnancy placenta seperation"
+      ],
+      "food": "health",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "in some women, the placenta separates from the inner uterine wall. this separation, or abruption, can be mild, moderate, or severe. if severe, the fetus cannot get the oxygen and nutrients needed to s..."
+    },
+    {
+      "patterns": [
+        "smoking, caffeine and alcohol during pregnancy:"
+      ],
+      "food": "smoking,",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "some pregnant women may be unaware that smoking and consuming alcohol and caffeinated drinks during pregnancy could risk the health of their unborn baby. for example:\nsmoking – a woman who smokes duri..."
+    },
+    {
+      "patterns": [
+        "tools to track ovulation:"
+      ],
+      "food": "tools",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "there are simple tools that you can use to know when you are ovulating. you can plan your fun accordingly:\nmeasuring basal temperature of your body everyday. you need a basal thermometer which you sho..."
+    },
+    {
+      "patterns": [
+        "how long after an abortion will pregnancy tests be accurate"
+      ],
+      "food": "how",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "pregnancy tests look for a high level of a hormone called human chorionic gonadotropin (hcg). pregnancy hormones decline rapidly after an abortion but don’t completely diminish to normal levels right ..."
+    },
+    {
+      "patterns": [
+        "care for yourself after an abortion: when to contact a doctor"
+      ],
+      "food": "care",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "when to contact a doctor:\nmany abortion clinics provide a 24-hour advice line that can help people determine whether their symptoms need treatment. individuals should call the advice line, their local..."
+    },
+    {
+      "patterns": [
+        "heartburn and acid reflux:"
+      ],
+      "food": "heartburn",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "otc antacids containing alginic acid, aluminum, magnesium, and calcium are generally safe during pregnancy:\naluminum hydroxide-magnesium hydroxide (maalox; category b)\ncalcium carbonate (tums; categor..."
+    },
+    {
+      "patterns": [
+        "pregnancy do’s - 1. do take a multivitamin"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "1. do take a multivitamin\neating a balanced diet that’s rich in vitamins and minerals is the best way to provide your body with all of the healthy nutrients it needs to support a growing baby. a healt..."
+    },
+    {
+      "patterns": [
+        "pregnancy do’s - 4. do eat seafood"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "4. do eat seafood\nseafood is loaded with vitamins and minerals, such as heart-healthy omega-3 fatty acids, zinc, and iron. these are all important for both mom and baby. but undercooked or raw seafood..."
+    },
+    {
+      "patterns": [
+        "pregnancy do’s - 7. do get a flu shot"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "7. do get a flu shot\npregnant women can and shouldtrusted source get a flu vaccine as long as you don’t have a contraindication as noted by the manufacturer. the injection isn’t a live virus. you cann..."
+    },
+    {
+      "patterns": [
+        "pregnancy do’s - 8. do gain weight smartly"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "8. do gain weight smartly\nthe “eat for two” advice to expecting mothers isn’t a license to eat whatever you’d like. instead, women need to be strategic about what they eat and how much. gaining a lot ..."
+    },
+    {
+      "patterns": [
+        "pregnancy don’ts: 1. don’t smoke"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "1.  don’t smoke\nbabies born to women who smoke during pregnancy are more likelytrusted source to have a lower birth weight and are at a greater risk for learning disabilities than children born to non..."
+    },
+    {
+      "patterns": [
+        "pregnancy don’ts: 2. don’t drink alcohol"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "2. don’t drink alcohol\nalcohol may greatly impact your baby’s development. people who drink alcohol while pregnant couldtrusted source deliver a baby with fetal alcohol syndrome (fas). symptoms of fas..."
+    },
+    {
+      "patterns": [
+        "pregnancy don’ts: 3. don’t eat raw meat"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "3. don’t eat raw meat\nraw and undercooked meat and eggs carry the risk of foodborne illness, such as listeriosis and toxoplasmosis. food poisoning is also a possibility. these conditions can cause ser..."
+    },
+    {
+      "patterns": [
+        "pregnancy don’ts: 4. don’t eat deli meat"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "4. don’t eat deli meat\ndeli meats — including hot dogs, sausages, smoked salmon, and other cured meats — can cause foodborne illness, such as listeriosis and toxoplasmosis. meats that are sliced have ..."
+    },
+    {
+      "patterns": [
+        "pregnancy don’ts: 5. don’t eat unpasteurized milk products"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "5. don’t eat unpasteurized milk products\ncalcium is very important for growing babies, but moms have to be careful how they get their calcium from dairy. raw milk isn’t recommendedtrusted source for e..."
+    },
+    {
+      "patterns": [
+        "pregnancy don’ts: 6. don’t sit in a hot tub or sauna"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "6. don’t sit in a hot tub or sauna\nthough relaxing, the high-heat environment of hot tubs, jacuzzis, and saunas may be too dangerous for expecting mothers. in fact, research suggests that using one of..."
+    },
+    {
+      "patterns": [
+        "pregnancy don’ts: 7. don’t drink a lot of caffeine"
+      ],
+      "food": "pregnancy",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "7. don’t drink a lot of caffeine\ncaffeine can travel through the placenta and increase your baby’s heart rate. current research suggests that women can safely consume a cup or two of coffee each day, ..."
+    },
+    {
+      "patterns": [
+        "reasons for difficulty in getting pregnant"
+      ],
+      "food": "reasons",
+      "safe_amount": "Moderate consumption as advised by healthcare provider",
+      "danger_level": "moderate",
+      "warning": "ovulation: women may not ovulate regularly due to hormonal imbalances, stress, low body weight, or obesity. polycystic ovary syndrome (pcos) is a hormonal disorder that can also cause infertility. \nut..."
+    }
+  ],
+  "risky_activities": [
+    {
+      "patterns": [
+        "high glucose levels"
+      ],
+      "activity": "high",
+      "danger_level": "moderate",
+      "warning": "gestational diabetes is diabetes diagnosed for the first time during pregnancy. it causes high blood sugar that can affect your pregnancy and your baby's health. some risk factors include being overwe..."
+    },
+    {
+      "patterns": [
+        "exercise during pregnancy"
+      ],
+      "activity": "exercise",
+      "danger_level": "moderate",
+      "warning": "walking is beneficial during pregnancy as it provides regular, gentle exercise that helps keep you active. it's a simple way to stay moving and promote overall well-being. exercising during pregnancy,..."
+    },
+    {
+      "patterns": [
+        "content of prenatal care checks"
+      ],
+      "activity": "content",
+      "danger_level": "moderate",
+      "warning": "during prenatal care appointments, the midwife or doctor will check the health of both you and your baby. they will provide valuable information to support a healthy pregnancy, including guidance on n..."
+    },
+    {
+      "patterns": [
+        "sex during pregnancy"
+      ],
+      "activity": "sex",
+      "danger_level": "moderate",
+      "warning": "yes, it is generally safe to have sex during pregnancy, but it's advised to avoid it in the first trimester (first 12 weeks). during this time, the pregnancy is fragile, and the risk of infections and..."
+    },
+    {
+      "patterns": [
+        "recover tight vagina after childbirth"
+      ],
+      "activity": "recover",
+      "danger_level": "moderate",
+      "warning": "pelvic exercises, such as kegel exercises, are known to help in recovering vaginal tightness and toning pelvic muscles after childbirth. to regain vaginal tightness after childbirth, consider performi..."
+    },
+    {
+      "patterns": [
+        "fallopian_tube"
+      ],
+      "activity": "fallopian_tube",
+      "danger_level": "moderate",
+      "warning": "the fallopian tubes connect the uterus and ovaries, transporting eggs and playing a crucial role in fertilization...."
+    },
+    {
+      "patterns": [
+        "urethra_male_function"
+      ],
+      "activity": "urethra_male_function",
+      "danger_level": "moderate",
+      "warning": "the urethra carries urine from the bladder and out through the penis. it also transports semen from the prostate and out of the penis during ejaculation...."
+    },
+    {
+      "patterns": [
+        "pregnancy, stomach, intestines, digestion, heartburn, constipation"
+      ],
+      "activity": "pregnancy,",
+      "danger_level": "moderate",
+      "warning": "during pregnancy, hormonal changes often slow down digestion, which can lead to discomfort. the slowing of digestion is commonly associated with heartburn, caused by the relaxation of the valve betwee..."
+    },
+    {
+      "patterns": [
+        "pregnancy, ligaments, joints, hormonal changes"
+      ],
+      "activity": "pregnancy,",
+      "danger_level": "moderate",
+      "warning": "during pregnancy, hormonal changes cause the ligaments supporting your joints to gradually loosen, particularly in the pelvic area. this can result in pain, especially during physical activity, and in..."
+    },
+    {
+      "patterns": [
+        "pregnancy, healthy weight gain, diet, physical activity"
+      ],
+      "activity": "pregnancy,",
+      "danger_level": "moderate",
+      "warning": "weight gain during pregnancy is essential for the health of both the mother and the baby, as it supports the growth and development of the fetus. however, it’s not just about gaining weight; maintaini..."
+    },
+    {
+      "patterns": [
+        "sexual activity during pregnancy"
+      ],
+      "activity": "sexual",
+      "danger_level": "moderate",
+      "warning": "in certain cases, your prenatal care provider may advise against sexual intercourse, particularly if there are complications like bleeding, abdominal pain, or concerns about premature labor. it's impo..."
+    },
+    {
+      "patterns": [
+        "being active day to day"
+      ],
+      "activity": "being",
+      "danger_level": "moderate",
+      "warning": "physical activity, even in small quantities, is good for your pregnancy! if you’re not used to being active in your everyday life, start slowly and gradually add more. getting around on foot, going fo..."
+    },
+    {
+      "patterns": [
+        "choice of activities"
+      ],
+      "activity": "choice",
+      "danger_level": "moderate",
+      "warning": "choose your activities based on your fitness level and what you feel like doing. you can continue many of the activities you enjoyed before becoming pregnant. however, you may have to adapt some of th..."
+    },
+    {
+      "patterns": [
+        "precautions for physical activity"
+      ],
+      "activity": "precautions",
+      "danger_level": "moderate",
+      "warning": "don’t worry—exercise doesn’t increase the risk of miscarriage or harm to your baby. your prenatal care provider will tell you if your health situation prevents physical activities. however, activities..."
+    },
+    {
+      "patterns": [
+        "health and safety at work during pregnancy"
+      ],
+      "activity": "health",
+      "danger_level": "moderate",
+      "warning": "if you are pregnant or breastfeeding and believe your working conditions could be harmful to your health or your baby’s, discuss your concerns with your prenatal care provider. in québec, the for a sa..."
+    },
+    {
+      "patterns": [
+        "air travel during pregnancy"
+      ],
+      "activity": "air",
+      "danger_level": "moderate",
+      "warning": "pregnant women can generally travel by air without issue, as there are no universal regulations prohibiting them from flying. however, airlines may have their own specific rules, particularly for wome..."
+    },
+    {
+      "patterns": [
+        "overseas travel during pregnancy"
+      ],
+      "activity": "overseas",
+      "danger_level": "moderate",
+      "warning": "before planning a trip abroad, consult your prenatal care provider about your destination, trip duration, and any required vaccines. they can adjust your prenatal care as needed and may refer you to a..."
+    },
+    {
+      "patterns": [
+        "zika virus and pregnancy"
+      ],
+      "activity": "zika",
+      "danger_level": "moderate",
+      "warning": "pregnant women are advised to postpone travel to areas affected by the zika virus due to the severe risks it poses to the baby, including birth defects like microcephaly. the virus is transmitted thro..."
+    },
+    {
+      "patterns": [
+        "insurance and pregnancy"
+      ],
+      "activity": "insurance",
+      "danger_level": "moderate",
+      "warning": "before traveling abroad during pregnancy, ensure that your insurance policy covers medical expenses in the event of hospitalization or childbirth, including for your baby. this coverage is especially ..."
+    },
+    {
+      "patterns": [
+        "clscs"
+      ],
+      "activity": "clscs",
+      "danger_level": "moderate",
+      "warning": "clscs provide a wide range of health and social services to pregnant women and parents, and they can also inform you about available services in your region. if you have any questions about your healt..."
+    },
+    {
+      "patterns": [
+        "prenatal activities"
+      ],
+      "activity": "prenatal",
+      "danger_level": "moderate",
+      "warning": "prenatal activities like yoga, aerobics, aquafitness, and other classes provide a fun way to stay active, meet other expectant parents, and gain useful information during pregnancy. these activities v..."
+    },
+    {
+      "patterns": [
+        "questions during first prenatal appointment"
+      ],
+      "activity": "questions",
+      "danger_level": "moderate",
+      "warning": "during your first prenatal appointment, your health professional will likely ask about the date of your last menstrual period, your health before and since pregnancy, previous pregnancies, family medi..."
+    },
+    {
+      "patterns": [
+        "varicose veins and swelling"
+      ],
+      "activity": "varicose",
+      "danger_level": "moderate",
+      "warning": "varicose veins and swelling during pregnancy are caused by increased blood volume, pressure from the uterus, and restricted circulation, leading to fluid retention in the legs. varicose veins are comm..."
+    },
+    {
+      "patterns": [
+        "contractions before 37 weeks"
+      ],
+      "activity": "contractions",
+      "danger_level": "moderate",
+      "warning": "before 37 weeks, it’s normal to experience braxton hicks contractions, which are irregular, sometimes painful, and often triggered by position changes, standing for long periods, or sexual activity. t..."
+    },
+    {
+      "patterns": [
+        "grieving after pregnancy loss"
+      ],
+      "activity": "grieving",
+      "danger_level": "moderate",
+      "warning": "after a miscarriage or ectopic pregnancy, it is normal to feel sad, distressed, and go through a period of mourning. emotions such as anger, denial, and confusion are common, and some women may even f..."
+    },
+    {
+      "patterns": [
+        "support from family and friends"
+      ],
+      "activity": "support",
+      "danger_level": "moderate",
+      "warning": "whether breastfeeding is a familiar practice in your family or you're the first to do so, it’s important to communicate your plans and intentions clearly. let your family and friends know how they can..."
+    },
+    {
+      "patterns": [
+        "coping with childbirth pain"
+      ],
+      "activity": "coping",
+      "danger_level": "moderate",
+      "warning": "to manage childbirth pain, you can use techniques such as movement and trying different positions. moving, walking, squatting, or using a physio ball can help labor progress and provide relief by find..."
+    },
+    {
+      "patterns": [
+        "pudendal nerve block for pain relief"
+      ],
+      "activity": "pudendal",
+      "danger_level": "moderate",
+      "warning": "a pudendal nerve block is a pain relief method given just before the pushing stage of labor. it works by reducing pain in the perineum and vaginal area. the procedure involves injecting an anesthetic ..."
+    },
+    {
+      "patterns": [
+        "postpartum urinary and pelvic floor care"
+      ],
+      "activity": "postpartum",
+      "danger_level": "moderate",
+      "warning": "it is normal to experience urine leakage and a burning sensation while urinating in the days following childbirth. you can relieve the burning by spraying your vulva with warm water while urinating. i..."
+    },
+    {
+      "patterns": [
+        "postpartum physical activity"
+      ],
+      "activity": "postpartum",
+      "danger_level": "moderate",
+      "warning": "yes, it is safe to gradually resume physical activity after childbirth once you feel ready and your pain has subsided. begin with low-intensity activities, such as walking, starting with one daily wal..."
+    },
+    {
+      "patterns": [
+        "postpartum sexuality"
+      ],
+      "activity": "postpartum",
+      "danger_level": "moderate",
+      "warning": "after childbirth, many people experience a decrease in sexual desire due to factors such as fatigue, hormonal changes, the adjustment to parenthood, and the physical or emotional recovery from childbi..."
+    },
+    {
+      "patterns": [
+        "1st trimester scenario week 1-2"
+      ],
+      "activity": "1st",
+      "danger_level": "moderate",
+      "warning": "week 1-2 -- baby: your baby is still just a glimmer in your eye. it’s difficult to know exactly when conception occurred, so doctors calculate your due date from the beginning of your last menstrual c..."
+    },
+    {
+      "patterns": [
+        "1st trimester scenario week 12"
+      ],
+      "activity": "1st",
+      "danger_level": "moderate",
+      "warning": "week 12 -- baby: your baby is 2.5 inches long, about the size of a garlic bulb. all parts of your baby are developing, from tooth buds to toenails. there’s now a recognizable profile, with a clear nos..."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 18"
+      ],
+      "activity": "2nd",
+      "danger_level": "moderate",
+      "warning": "week 18 -- baby: your baby's rapid growth spurt is tapering off, but reflexes are kicking in. the baby can yawn, stretch, and make facial expressions, even frown. taste buds are beginning to develop a..."
+    },
+    {
+      "patterns": [
+        "early symptoms of pregnancy- missed period"
+      ],
+      "activity": "early",
+      "danger_level": "moderate",
+      "warning": "missed period - missing a period is often the first sign of possible pregnancy. however, some women experience light bleeding around the time of their expected period.missed period is one of the very ..."
+    },
+    {
+      "patterns": [
+        "other symptoms of pregnancy - backache"
+      ],
+      "activity": "other",
+      "danger_level": "moderate",
+      "warning": "backache -  back pain during pregnancy can affect more than 1 in 3 women. this is usually due to loosening of ligaments and change in posture due to the growing pregnancy. you can help reduce back pai..."
+    },
+    {
+      "patterns": [
+        "other symptoms of pregnancy - varicose veins and leg oedema (swelling)"
+      ],
+      "activity": "other",
+      "danger_level": "moderate",
+      "warning": "varicose veins and leg oedema (swelling) - varicose veins of the legs are very common in pregnancy due to a combination of factors, including increased volume of circulating blood during pregnancy, an..."
+    },
+    {
+      "patterns": [
+        "fetal development stages (1st trimester) month 2 (weeks 5 - 8) :"
+      ],
+      "activity": "fetal",
+      "danger_level": "moderate",
+      "warning": "month 2 (weeks 5 - 8) :\nthe second month of pregnancy is when most people realize they’re pregnant. pregnancy hormones go into overdrive, and by about the fifth week, an at-home pregnancy test will sh..."
+    },
+    {
+      "patterns": [
+        "pregnancy risks"
+      ],
+      "activity": "pregnancy",
+      "danger_level": "moderate",
+      "warning": "each trimester or phase of pregnancy carries its own unique risks. it’s hard to pinpoint specific weeks as being more or less important. however, most healthcare providers will say the most important ..."
+    },
+    {
+      "patterns": [
+        "care for yourself after an abortion: emotional care"
+      ],
+      "activity": "care",
+      "danger_level": "moderate",
+      "warning": "emotional care:\nchoosing to have an abortion can be a difficult decision, and it can be an emotionally challenging experience.\nhormonal shifts exacerbate this after the procedure, which can cause mood..."
+    },
+    {
+      "patterns": [
+        "pregnancy do’s - 3. do workout"
+      ],
+      "activity": "pregnancy",
+      "danger_level": "moderate",
+      "warning": "3. do work out\ngone are the days of pregnant women avoiding lifting a finger during their pregnancies: we now know that exercise is good for mama and baby. in fact, regular exercise may help you comba..."
+    },
+    {
+      "patterns": [
+        "pregnancy do’s - 6. do practice yoga"
+      ],
+      "activity": "pregnancy",
+      "danger_level": "moderate",
+      "warning": "6. do practice yoga\nyou should avoid bikram or hot yoga, but other yoga modalities are fine when you’re expecting. seek out prenatal or gentle yoga classes that are designed for mothers-to-be. instruc..."
+    }
+  ],
+  "emergency_keywords": [
+    {
+      "patterns": [
+        "pain or burning during urination"
+      ],
+      "response": "⚠️ URGENT: when a woman becomes pregnant, her immune system goes down, making her susceptible to infections such as a uti. a uti is a bacterial infection in the ... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "fever, tiredness, and shakiness"
+      ],
+      "response": "⚠️ URGENT: it is important to see your health care provider if you think you have a uti or any fever. if you are experiencing fever, tiredness, or shakiness, you... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "preterm labor pains"
+      ],
+      "response": "⚠️ URGENT: not all contractions mean you’re in labor. you may have contractions on and off before true labor starts. these are called false labor pains or braxto... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "swollen feet during pregnancy"
+      ],
+      "response": "⚠️ URGENT: it's normal to experience some swelling in pregnancy, especially in your legs, ankles, feet, and fingers. this swelling tends to worsen towards the en... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "sharp pains in the stomach during pregnancy"
+      ],
+      "response": "⚠️ URGENT: round ligament pain is one of the most common discomforts during pregnancy. the round ligaments are connective tissue cords that support the uterus on... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "bleeding during pregnancy"
+      ],
+      "response": "⚠️ URGENT: in early pregnancy, you might experience harmless light bleeding, known as \"spotting.\" this occurs when the embryo implants itself in the uterine wall... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "placental complications"
+      ],
+      "response": "⚠️ URGENT: placental complications during pregnancy include placental abruption and placenta previa. placental abruption occurs when the placenta detaches from t... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "bleeding in late pregnancy"
+      ],
+      "response": "⚠️ URGENT: bleeding in late pregnancy can indicate various conditions such as placental complications, vaginal or cervical infections, or preterm labor. it's cru... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "herbs to avoid during pregnancy"
+      ],
+      "response": "⚠️ URGENT: it is generally advised to avoid unprescribed herbs during pregnancy. for example, herbs like licorice, aloe, barberry, black cohosh, blue cohosh, don... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "bleeding after implant"
+      ],
+      "response": "⚠️ URGENT: you need to go to a health facility and get it handled medically. you do not have to get the implant removed unless advised by the medical personnel. ... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "nighttime crying"
+      ],
+      "response": "⚠️ URGENT: it sounds like your baby might be experiencing colic pain. consider using gripe water as prescribed. excessive crying at night could be due to colic p... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "iud and uti relationship"
+      ],
+      "response": "⚠️ URGENT: iuds themselves do not directly cause utis, but maintaining high hygiene standards is crucial to prevent infections. using an iud does not cause utis,... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "bleeding during pregnancy"
+      ],
+      "response": "⚠️ URGENT: bleeding during pregnancy is not normal and could indicate a serious issue like a miscarriage. it's crucial to seek immediate medical attention. bleed... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "anemia"
+      ],
+      "response": "⚠️ URGENT: condition that can lead to severe fatigue, often \r\ncaused by a lack of iron in the blood... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "hemorrhage"
+      ],
+      "response": "⚠️ URGENT: heavy bleeding.... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "pregnancy, bladder, kidneys, frequent urination"
+      ],
+      "response": "⚠️ URGENT: during pregnancy, both bladder and kidney function undergo changes. the kidneys increase in volume and filter more liquid, which can lead to a more fr... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "paint and paint remover during pregnancy"
+      ],
+      "response": "⚠️ URGENT: most interior paints are latex-based, meaning they are water-thinned and generally considered safe for occasional use during pregnancy. however, oil-b... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "listeriosis, pregnancy, risks, symptoms"
+      ],
+      "response": "⚠️ URGENT: listeriosis is a rare disease caused by the bacteria listeria monocytogenes. while typically harmless for healthy adults, pregnant women face a higher... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "measles, pregnancy, infection, risk, miscarriage"
+      ],
+      "response": "⚠️ URGENT: measles is a highly contagious disease, and pregnant women who contract it may experience a more severe form of the illness. they are also at a higher... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "contagious diseases, pregnancy, stis, risk"
+      ],
+      "response": "⚠️ URGENT: if you come into contact with diseases like roseola, hand-foot-mouth disease, or scarlet fever during pregnancy, there is no specific risk to your pre... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "pregnancy discomforts and fatigue"
+      ],
+      "response": "⚠️ URGENT: pregnancy brings about various physical changes that can cause discomforts, such as fatigue, which is common in the early stages and may return in the... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "leg cramps during pregnancy"
+      ],
+      "response": "⚠️ URGENT: leg cramps often occur during the second half of pregnancy and affect more than 50% of pregnant women. they are caused by the build-up of lactic and p... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "hemorrhoids during pregnancy"
+      ],
+      "response": "⚠️ URGENT: hemorrhoids are common during the 2nd and 3rd trimesters, affecting 30% to 40% of pregnant women. they are caused by the pressure from the expanding u... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "numbness and pain in the hands"
+      ],
+      "response": "⚠️ URGENT: numbness and pain in the hands during pregnancy, common in the 2nd and 3rd trimesters, are often caused by fluid retention (oedema), which compresses ... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "pregnancy gingivitis"
+      ],
+      "response": "⚠️ URGENT: pregnancy gingivitis, which affects up to 100% of pregnant women, typically begins in the second month and is caused by hormonal changes that make the... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "vaginal bleeding after 14 weeks of pregnancy"
+      ],
+      "response": "⚠️ URGENT: vaginal bleeding after the first trimester is not normal and should be evaluated by a health professional immediately. this bleeding could be due to i... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "loss of consciousness (fainting) during pregnancy"
+      ],
+      "response": "⚠️ URGENT: while fainting can be normal during pregnancy, it's important to consult a health professional if you experience dizziness or fainting. you should go ... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "severe headaches, upper abdominal pain, or vision changes during pregnancy"
+      ],
+      "response": "⚠️ URGENT: if you experience severe headaches, upper abdominal pain, sudden changes in vision, or a general feeling of being unwell during pregnancy, you should ... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "abdominal pain and heartburn"
+      ],
+      "response": "⚠️ URGENT: heartburn is characterized by pain in the upper abdomen and a burning sensation caused by excess stomach acid. unlike other types of abdominal pain, h... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "intestinal cramps"
+      ],
+      "response": "⚠️ URGENT: intestinal cramps are characterized by pain throughout the abdomen, which can be caused by conditions like diarrhea or constipation. the discomfort ty... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "urinary tract infection"
+      ],
+      "response": "⚠️ URGENT: a urinary tract infection (uti) is characterized by pain in the lower abdomen and sometimes the back, frequent urination in small amounts, and a false... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "ligament pain"
+      ],
+      "response": "⚠️ URGENT: ligament pain during pregnancy is caused by the stretching of the ligaments in the lower abdomen. it typically occurs when you move, exert yourself ph... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "uterine contractions"
+      ],
+      "response": "⚠️ URGENT: uterine contractions are characterized by painful hardening of the uterus. the first contractions may feel similar to menstrual cramps. the pain typic... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "miscarriage and mourning"
+      ],
+      "response": "⚠️ URGENT: early pregnancy bleeding is common and may occur due to changes like embryo implantation in the uterus. however, about half of women who experience bl... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "impact of domestic violence during pregnancy"
+      ],
+      "response": "⚠️ URGENT: all forms of violence—psychological, verbal, physical, sexual, or economic—can have severe effects on both the woman's and the child's health. victims... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "bringing your baby to the breast"
+      ],
+      "response": "⚠️ URGENT: getting a good latch is crucial for preventing breastfeeding pain and nipple injuries. in the early days, both you and your baby will learn how to est... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "common concerns and possible problems"
+      ],
+      "response": "⚠️ URGENT: despite the many benefits of breastfeeding, some women have concerns, such as fears about being able to breastfeed, not producing enough milk, experie... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "preparing for a vbac"
+      ],
+      "response": "⚠️ URGENT: preparing for a vbac involves the same steps as preparing for any vaginal birth, such as taking prenatal classes and learning about pain relief option... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "contractions and labor"
+      ],
+      "response": "⚠️ URGENT: contractions mark the start of labor for most women. during contractions, the belly tightens, and pain is experienced, typically lasting at least 20 s... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "using water for pain relief"
+      ],
+      "response": "⚠️ URGENT: water can help manage childbirth pain through baths or showers, which are often available in hospitals and birthing centers. many women find the warmt... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "massage for pain relief"
+      ],
+      "response": "⚠️ URGENT: massage can ease childbirth pain by reducing anxiety and helping women cope with contractions. gentle massage provides comfort, while vigorous massage... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "membrane sweep"
+      ],
+      "response": "⚠️ URGENT: a membrane sweep, or stripping the membranes, is a procedure that may be suggested toward the end of pregnancy to help trigger uterine contractions an... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "epidural anaesthesia"
+      ],
+      "response": "⚠️ URGENT: epidural anaesthesia is a highly effective pain relief method during childbirth. it involves injecting a local anaesthetic through a catheter inserted... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "loss of newborn, grief, coping with loss"
+      ],
+      "response": "⚠️ URGENT: the loss of a newborn is an incredibly painful experience, and it’s important to acknowledge the deep emotional and physical challenges parents may fa... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "uterine contractions"
+      ],
+      "response": "⚠️ URGENT: after childbirth, uterine contractions can occur, especially while breastfeeding. these contractions may be more intense if it is not your first pregn... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "excessive crying (colic)"
+      ],
+      "response": "⚠️ URGENT: some babies experience excessive crying, often referred to as colic, where they cry for more than three hours a day, particularly in the late afternoo... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "2nd trimester scenario week 19"
+      ],
+      "response": "⚠️ URGENT: week 19 -- baby: your baby's skin is developing and transparent, appearing red because blood vessels are visible through it. the main airways of your ... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "3rd trimester scenario week 38"
+      ],
+      "response": "⚠️ URGENT: week 38 -- baby: most of your baby's downy hair, lanugo, and whitish coating, vernix, are disappearing. your baby is getting its antibodies from you t... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "labor & delivery stages of labor"
+      ],
+      "response": "⚠️ URGENT: stages of labor -- labor is typically divided into three stages:\nstage 1. the first stage of labor is divided into three phases: latent, active, and t... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "other symptoms of pregnancy - haemorroids"
+      ],
+      "response": "⚠️ URGENT: haemorroids - you may develop haemorrhoids (also known as piles) as a result of straining from constipation or the pressure of your baby’s head. be re... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "symptoms that can affect preganancy negetively"
+      ],
+      "response": "⚠️ URGENT: it is recommended that you contact your hospital or carer if you are worried or if you have any of the following during pregnancy:vaginal bleeding, le... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "first trimester pregnancy symptoms : bleeding and spotting"
+      ],
+      "response": "⚠️ URGENT: symptoms- \nbleeding, spotting - light bleeding or spotting is normal during the first trimester of pregnancy. it usually doesn’t signal a major proble... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "first trimester pregnancy symptoms : bleeding and spotting"
+      ],
+      "response": "⚠️ URGENT: what to do? - wear a pad and keep track of how much you’re bleeding, noting the blood color and whether it’s smooth or has clots. also note if you are... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "first trimester pregnancy symptoms : bleeding and spotting"
+      ],
+      "response": "⚠️ URGENT: when to call? - if you have bleeding that soaks a pad, intense cramping or severe abdominal pain, call 911 or go to the emergency room.... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "second trimester pregnancy symptoms : round ligament pain"
+      ],
+      "response": "⚠️ URGENT: symptoms-  \nround ligament pain - as your baby grows, your uterus expands and extends out of your pelvis. women have two round ligaments — one each on... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "second trimester pregnancy symptoms : round ligament pain"
+      ],
+      "response": "⚠️ URGENT: when to call? - if you’re experiencing round ligament pain, discuss it with your doctor or midwife at your next visit.... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "second trimester pregnancy symptoms : other common symptoms"
+      ],
+      "response": "⚠️ URGENT: other common symptoms:\nenlarged breasts\nurinary tract infections\nnighttime leg cramps\nsensitive or bleeding gums\na dark line down your abdomen\nfeeling... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "health problems during pregnancy miscarraige"
+      ],
+      "response": "⚠️ URGENT: pregnancy loss from natural causes before the 20th week is considered a miscarriage. it is hard to estimate exactly how many pregnancies end in miscar... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "health problems during pregnancy bleeding"
+      ],
+      "response": "⚠️ URGENT: this condition occurs when the placenta covers part of the opening of the cervix inside the uterus. it can cause painless bleeding during the second a... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "health problems during pregnancy pre-eclampsia"
+      ],
+      "response": "⚠️ URGENT: preeclampsia is a quick or sudden onset of high blood pressure after the 20th week of pregnancy. this condition causes high blood pressure, swelling o... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "usage of contraceptives"
+      ],
+      "response": "⚠️ URGENT: contraceptives are mostly used to help prevent women from becoming pregnant. some hormonal contraceptives may also be prescribed to:\nhelp with acne co... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        ""
+      ],
+      "response": "⚠️ URGENT: acne\nappetite changes\nbreast tenderness, enlargement or discharge\nchanges to menstrual flow, bleeding or spotting between periods, painful or missed p... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "care for yourself after an abortion:medical care"
+      ],
+      "response": "⚠️ URGENT: medical care after an abortion:\nmost people who have abortions will have a follow-up appointment in a few weeks. if there are no signs of complication... Please contact your healthcare provider immediately."
+    },
+    {
+      "patterns": [
+        "mild and severe allergies:"
+      ],
+      "response": "⚠️ URGENT: mild allergies may respond well to lifestyle measures. if you need some extra help, the following otc oral antihistamines are generally considered saf... Please contact your healthcare provider immediately."
+    }
+  ]
+}
