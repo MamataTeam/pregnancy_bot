@@ -5,7 +5,7 @@ from pathlib import Path
 print("🔍 Checking setup...\n")
 
 # Check model
-model_path = Path("model/llama-2-7b-chat.Q4_K_M.gguf")
+model_path = Path("model/llama-2-7b-chat.Q3_K_M.gguf")
 if model_path.exists():
     size_gb = model_path.stat().st_size / (1024**3)
     print(f"✅ Model file found! ({size_gb:.2f} GB)")
